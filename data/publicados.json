@@ -2084,6 +2084,35 @@
       "tema": "Google confirma no Reddit correção do consumo excessivo de RAM do Gemini web no Chrome (até 8,4 GB por aba)",
       "data": "2026-11-27",
       "post": "2026-11-27-google-corrige-consumo-de-ram-do-gemini-no-chrome"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "urls": [
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      ],
+      "tema": "OpenAI contra-processa a Apple (Bloomberg, 27/11): pressão ilegal sobre fornecedores contra seu hardware, restrições de contratação de engenheiros e roubo de segredos; Apple chama de tentativa de distração do seu processo de julho (Tang Tan)",
+      "data": "2026-11-28",
+      "post": "2026-11-28-openai-contra-processa-apple"
+    },
+    {
+      "url": "https://scottaaronson.blog/?p=10379",
+      "urls": [
+        "https://scottaaronson.blog/?p=10379",
+        "https://scottaaronson.blog/?p=10387",
+        "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/ia-estaria-proxima-de-quebrar-criptografia-e-expor-dados-de-bancos-e-governos/"
+      ],
+      "tema": "Scott Aaronson diz estar 'virtualmente certo' por fontes que laboratórios de IA têm resultados bombásticos em criptoanálise que podem quebrar sistemas em uso; sem detalhes, sem confirmação de laboratórios; post seguinte fala em avanço teórico sem perigo imediato",
+      "data": "2026-11-28",
+      "post": "2026-11-28-aaronson-rumores-ia-criptografia"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "urls": [
+        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      ],
+      "tema": "Sakana AI começa em novembro o treino do Sawara, primeiro modelo de fundação próprio (pequeno no início de 2027, depois maior), focado em on-premises, cibersegurança e governo; David Ha nega IPO no curto prazo",
+      "data": "2026-11-28",
+      "post": "2026-11-28-sakana-ai-sawara-modelo-proprio"
     }
   ]
 }
