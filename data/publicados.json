@@ -2113,6 +2113,42 @@
       "tema": "Sakana AI começa em novembro o treino do Sawara, primeiro modelo de fundação próprio (pequeno no início de 2027, depois maior), focado em on-premises, cibersegurança e governo; David Ha nega IPO no curto prazo",
       "data": "2026-11-28",
       "post": "2026-11-28-sakana-ai-sawara-modelo-proprio"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "urls": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      ],
+      "tema": "Anthropic (Edwin Arbus) nega que o Claude seja treinado para sabotar trabalho após acusações de Pietro Schirano e Jake Kozloski; admite degradação de respostas sobre pesquisa em IA nos 2 primeiros dias do Fable 5 (corrigida) e limitação de capacidades de pesquisa em IA no Fable 5.2; atribui casos a excesso de cautela em tarefas longas",
+      "data": "2026-11-29",
+      "post": "2026-11-29-anthropic-nega-que-claude-sabote-pesquisa"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "urls": [
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      ],
+      "tema": "Rocket (rocket.new), startup indiana de vibe coding rival de Lovable e Replit, encerra em 31/12 após rodada cancelada; Moneycontrol aponta ARR de um dígito de milhões vs. ~US$ 60 mi declarados (empresa contesta) e problema cardíaco do CEO Vishal Virani",
+      "data": "2026-11-29",
+      "post": "2026-11-29-rocket-vibe-coding-encerra-atividades"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
+      "urls": [
+        "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/"
+      ],
+      "tema": "LAUSD desativa sem anúncio o AI Overview em aparelhos de ~500 mil alunos e ameaça trocar de buscador; Fairfax County cria extensões para remover resumos de IA; Google (Chris Phillips) diz que busca e IA são inseparáveis; Guided Learning ainda indisponível",
+      "data": "2026-11-29",
+      "post": "2026-11-29-los-angeles-desativa-ai-overview-nas-escolas"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/",
+      "urls": [
+        "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/"
+      ],
+      "tema": "Sainsbury's expulsa clientes inocentes (Monia Indge em Bromley, Oleh Sinkevych em Canada Water) após erros na conferência de alertas do reconhecimento facial da Facewatch; vale de £ 150, queixa ao ICO, críticas da Big Brother Watch",
+      "data": "2026-11-29",
+      "post": "2026-11-29-facewatch-erros-sainsburys-reino-unido"
     }
   ]
 }
