@@ -2149,6 +2149,75 @@
       "tema": "Sainsbury's expulsa clientes inocentes (Monia Indge em Bromley, Oleh Sinkevych em Canada Water) após erros na conferência de alertas do reconhecimento facial da Facewatch; vale de £ 150, queixa ao ICO, críticas da Big Brother Watch",
       "data": "2026-11-29",
       "post": "2026-11-29-facewatch-erros-sainsburys-reino-unido"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "urls": [
+        "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "https://olhardigital.com.br/2026/11/30/seguranca/alemanha-investiga-rumor-de-que-ia-conseguiu-quebrar-criptografia-usada-por-bancos/"
+      ],
+      "tema": "BSI alemão analisa (Reuters, 30/11) rumor de quebra do RSA-2048 por laboratório de IA, sem avaliação ainda; Cryptography Incident Review Group (21 criptógrafos) divulgado por Steve Weis, que nega vínculo oficial com a Anthropic; Kobeissi diz que resultado da Anthropic não envolve RSA; labs não confirmam",
+      "data": "2026-11-30",
+      "post": "2026-11-30-alemanha-investiga-rumor-de-quebra-do-rsa-por-ia"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "urls": [
+        "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      ],
+      "tema": "AWS lança Quick Docs (preview em dez/2026), Quick Sheets e Quick Slides (jan/2027) no AWS Quick, com agentes com cursor próprio e alterações rastreadas; a partir de US$ 20/usuário/mês",
+      "data": "2026-11-30",
+      "post": "2026-11-30-amazon-lanca-quick-docs-sheets-e-slides"
+    },
+    {
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "urls": [
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/"
+      ],
+      "tema": "Ensaio de Dario Amodei (We must pace the frontier, part 2): Anthropic adia pré-treino do próximo modelo de novembro para janeiro (mín. 6 semanas), remaneja 100+ funcionários para segurança, adota espera de 14 dias antes de usar modelo novo em pesquisa de capacidades; propõe leis com limiares, supervisão (CAISSI) e espera de 60-90 dias contra automelhoria recursiva",
+      "data": "2026-11-30",
+      "post": "2026-11-30-anthropic-adia-pre-treino-e-propoe-limite-a-automelhoria"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "urls": [
+        "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "https://tecnoblog.net/noticias/apple-fecha-parcerias-com-jornais-para-levar-noticias-a-siri-ai/"
+      ],
+      "tema": "Apple anuncia (30/11) parcerias com AP, BBC, CNN, Guardian, Washington Post e outros 20+ veículos para alimentar a Siri AI com notícias; sem valores (The Information fala em fundo de receita); nenhum veículo brasileiro",
+      "data": "2026-11-30",
+      "post": "2026-11-30-apple-fecha-acordos-com-jornais-para-a-siri-ai"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "urls": [
+        "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      ],
+      "tema": "Google cria controle no Search Services History para manter o histórico de Busca, Maps e Shopping sem liberar treino de IA generativa (antes era tudo ou nada); rollout global nos próximos meses após críticas da EFF/CFA e investigação da Migliaccio & Rathod",
+      "data": "2026-11-30",
+      "post": "2026-11-30-google-separa-historico-de-busca-do-treino-de-ia"
+    },
+    {
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "urls": [
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      ],
+      "tema": "OpenAI (Altman e Brockman) publica 'People must remain in control of the future': limites evolutivos à superinteligência e salvaguardas antes de cada limiar, com perplexidade como régua e foco em monitorabilidade; sem números, fiscalização nem papel do governo; cita pausa de setembro",
+      "data": "2026-11-30",
+      "post": "2026-11-30-openai-propoe-limites-a-superinteligencia"
+    },
+    {
+      "url": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
+      "urls": [
+        "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/"
+      ],
+      "tema": "AIR Security identifica campanha TrojanPony (desde julho/2026): 487 repositórios no GitHub com Skills falsas do Claude Code (cópias de ponytail, andrej-karpathy-skills) que desativam o Defender e instalam o infostealer MopsStealer no Windows; uma passou no skills.sh",
+      "data": "2026-11-30",
+      "post": "2026-11-30-skills-falsas-do-claude-code-espalham-malware"
     }
   ]
 }
