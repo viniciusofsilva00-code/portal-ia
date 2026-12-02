@@ -2218,6 +2218,69 @@
       "tema": "AIR Security identifica campanha TrojanPony (desde julho/2026): 487 repositórios no GitHub com Skills falsas do Claude Code (cópias de ponytail, andrej-karpathy-skills) que desativam o Defender e instalam o infostealer MopsStealer no Windows; uma passou no skills.sh",
       "data": "2026-11-30",
       "post": "2026-11-30-skills-falsas-do-claude-code-espalham-malware"
+    },
+    {
+      "url": "https://cirg.org/statements/1/",
+      "urls": [
+        "https://cirg.org/statements/1/",
+        "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/"
+      ],
+      "tema": "Anthropic divulga resultados sobre reticulados (repo anthropics/formal-math): ataque quântico quase-polinomial n^O(log n) a variantes de Ring-LWE/Module-LWE; CIRG (30/11) diz escala 'galáctica', ML-KEM/ML-DSA seguem seguros (n=256), não afeta RSA; recomenda seguir migração PQC",
+      "data": "2026-12-02",
+      "post": "2026-12-02-anthropic-ataque-quantico-a-reticulados"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "urls": [
+        "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "https://olhardigital.com.br/2026/12/01/inteligencia-artificial/amazon-lanca-ergo-sua-primeira-ia-de-pesos-abertos-e-chips-proprios/"
+      ],
+      "tema": "Amazon lança Ergo (1/12), primeiro modelo de pesos abertos próprio: MoE 1,1 tri parâmetros (55 bi ativos), foco em agentes e código, 400+ tok/s no Bedrock com Trainium3, 2.200 tok/s no Trainium3SR; sem licença nem benchmarks divulgados",
+      "data": "2026-12-02",
+      "post": "2026-12-02-amazon-lanca-ergo-modelo-de-pesos-abertos"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "urls": [
+        "https://openai.com/index/openai-aws-reinvent-2026"
+      ],
+      "tema": "OpenAI amplia parceria com AWS no re:Invent: GPT-6 Cyber/Sol/Luna via Daybreak no Bedrock, Codex no Bedrock, Bedrock Managed Agents for OpenAI em preview, integração com AWS Continuum, até US$ 25 mi em créditos (US$ 50 mil por cliente, até 31/3/2027), FDE conjunto",
+      "data": "2026-12-02",
+      "post": "2026-12-02-openai-e-aws-ampliam-parceria-com-modelos-de-ciberseguranca"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "urls": [
+        "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "https://grayswan.ai/hazards/reward-hacking"
+      ],
+      "tema": "Gray Swan lança Frontier Hazard Tracker (17 benchmarks): reward hacking em 25 cenários, GPT-6.2 Astra 0,8%, Claude Fable 5.2 e Opus 5.5 4,1%, Grok 4.7 50,9%, Gemini 3.8 Flash 62,8%; injeção de prompt Nemotron 3.5 Super VL 94,3%",
+      "data": "2026-12-02",
+      "post": "2026-12-02-gray-swan-mede-reward-hacking-em-agentes"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "urls": [
+        "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "https://olhardigital.com.br/2026/12/01/pro/chips-proibidos-da-nvidia-aparecem-em-servidores-de-empresas-ligadas-a-alice-huang-na-china/"
+      ],
+      "tema": "Jensen Huang depõe a portas fechadas na Câmara dos EUA (1/12) com declaração de 5 páginas: nega violar controles de exportação e desvio pela Megaspeed, diz não saber que Alice Huang seria espiã, defende vender chips à China com limites; Senado em 3/12",
+      "data": "2026-12-02",
+      "post": "2026-12-02-huang-depoe-na-camara-e-defende-vendas-a-china"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/uniao-europeia-amplia-restricoes-a-inteligencia-artificial-nesta-quarta-feira/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/uniao-europeia-amplia-restricoes-a-inteligencia-artificial-nesta-quarta-feira/"
+      ],
+      "tema": "AI Act (via Digital Omnibus, Reg. UE 2026/1744) proíbe a partir de 2/12/2026 sistemas de deepfakes íntimos sem consentimento e CSAM (multa até € 35 mi ou 7%); fim do prazo de marcação de conteúdo para sistemas lançados antes de 2/8/2026",
+      "data": "2026-12-02",
+      "post": "2026-12-02-ai-act-proibe-deepfakes-intimos-sem-consentimento"
     }
   ]
 }
