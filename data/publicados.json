@@ -2281,6 +2281,74 @@
       "tema": "AI Act (via Digital Omnibus, Reg. UE 2026/1744) proíbe a partir de 2/12/2026 sistemas de deepfakes íntimos sem consentimento e CSAM (multa até € 35 mi ou 7%); fim do prazo de marcação de conteúdo para sistemas lançados antes de 2/8/2026",
       "data": "2026-12-02",
       "post": "2026-12-02-ai-act-proibe-deepfakes-intimos-sem-consentimento"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      ],
+      "tema": "NSA, CISA e ONCD dizem que capacidade matemática de modelos de fronteira tem implicações reais para a criptografia; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle apoiam migração acelerada para PQC do NIST; CISA diz não haver ameaça imediata e generalizada; Matthew Prince fala em briefing urgente",
+      "data": "2026-12-03",
+      "post": "2026-12-03-governo-dos-eua-e-big-techs-pedem-pressa-na-migracao-pos-quantica"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "https://tecnoblog.net/noticias/openai-libera-agente-24x7-para-mais-usuarios/"
+      ],
+      "tema": "OpenAI libera Dots no ChatGPT Plus (US$ 20; antes Pro a partir de US$ 100, Business Premium e Enterprise), inclusive EEE, Reino Unido, Suíça e Brasil (gradual); 1Password, compras via Wallet (Plus EUA), painel de atividade e e-mail próprio em breve; redesign do app móvel com aba Dots",
+      "data": "2026-12-03",
+      "post": "2026-12-03-dots-chega-ao-chatgpt-plus"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      ],
+      "tema": "OpenAI reverte corte de acesso do Cursor (comprado pela SpaceX por ~US$ 60 bi, agora Grok Build) após novo acordo com a SpaceX; amplia acesso aos modelos Astra e inclui proteções sobre uso de modelos e saídas",
+      "data": "2026-12-03",
+      "post": "2026-12-03-openai-mantem-modelos-no-grok-build-ex-cursor"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      ],
+      "tema": "AWS e Anthropic anunciam no re:Invent o Claude on-premises pela primeira vez, via AWS AI Factories (Trainium/GPUs Nvidia) e Bedrock, com Claude Managed Agents for Amazon Bedrock e isolamento Nitro v7; sem preços, datas ou clientes",
+      "data": "2026-12-03",
+      "post": "2026-12-03-aws-leva-claude-para-data-centers-dos-clientes"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      ],
+      "tema": "Perplexity publica pós-incidente de ataque com o harness Cairn (primeira semana de novembro): coleta de credenciais e escalonamento de privilégios para tomar conta no Amazon Bedrock; C2 exposto revelou outras duas vítimas; empresa diz ter barrado",
+      "data": "2026-12-03",
+      "post": "2026-12-03-perplexity-detalha-ataque-com-agente-cairn"
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "urls": [
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      ],
+      "tema": "Google lança Gemini 4 Live (0,39 s até primeira resposta, 3x+ mais rápido que 3.8 Live) e Gemini 4 Live Translate (70+ idiomas, 1,83 s vs 3,2 s, S2S AutoMQM 0,64 vs 0,54; Qwen 3.8 0,66); 2.000+ vozes, clonagem de voz; óculos do Google em 10/12",
+      "data": "2026-12-03",
+      "post": "2026-12-03-google-lanca-gemini-4-live-e-live-translate"
+    },
+    {
+      "url": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
+      "urls": [
+        "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
+        "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/google-libera-funcao-tarefas-do-gemini-de-graca-no-brasil/",
+        "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/"
+      ],
+      "tema": "Muse da Meta lançado no Brasil em 3/12 (grátis, Power R$ 86/mês, Máximo R$ 429/mês, inclui WhatsApp, treina com conversas por padrão); Tarefas do Gemini grátis no Brasil em 2/12; Dots do ChatGPT Plus também no Brasil",
+      "data": "2026-12-03",
+      "post": "2026-12-03-muse-chega-ao-brasil-e-tarefas-do-gemini-fica-gratis"
     }
   ]
 }
