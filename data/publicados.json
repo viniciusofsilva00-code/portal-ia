@@ -2349,6 +2349,55 @@
       "tema": "Muse da Meta lançado no Brasil em 3/12 (grátis, Power R$ 86/mês, Máximo R$ 429/mês, inclui WhatsApp, treina com conversas por padrão); Tarefas do Gemini grátis no Brasil em 2/12; Dots do ChatGPT Plus também no Brasil",
       "data": "2026-12-03",
       "post": "2026-12-03-muse-chega-ao-brasil-e-tarefas-do-gemini-fica-gratis"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "urls": [
+        "https://huggingface.co/blog/qwen4",
+        "https://www.akitaonrails.com/2026/12/04/llm-open-source-benchmark-qwen-4-35b-o-novo-campeao/"
+      ],
+      "tema": "Alibaba lança Qwen4-35B-A3B (MoE multimodal, ~3,8B ativos, ~56B total, 1M contexto, Apache-2.0); Akita: 99,9 no benchmark-v3 na RTX 5090 (UD-IQ4_NL) vs 98,4 do Qwen3.8 Flash-Next e 94,3 do Inkling 2 Mini",
+      "data": "2026-12-04",
+      "post": "2026-12-04-alibaba-lanca-qwen4-35b-a3b"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      ],
+      "tema": "Depoimento de Jensen Huang no Comitê Bancário do Senado (3/12): admite contrabando, diz não conseguir rastrear chips, Fleet Intelligence, confirma relação com Alice Huang; Singapura 22% da receita; intimação de Lutnick para 17/12; Warren fala em encaminhar ao DOJ",
+      "data": "2026-12-04",
+      "post": "2026-12-04-huang-perde-credibilidade-no-senado"
+    },
+    {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "urls": [
+        "https://openai.com/index/expanding-ai-access-california-government"
+      ],
+      "tema": "OpenAI (OneGov 2.0) oferece ChatGPT Enterprise a órgãos estaduais e locais da Califórnia sem taxa por usuário e com 50% de desconto no uso, sem mínimo de licenças; webinar em 10/12",
+      "data": "2026-12-04",
+      "post": "2026-12-04-openai-oferece-chatgpt-enterprise-a-governos-da-california"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/04/pro/bitcoin-cai-mais-de-14-apos-alerta-de-empresas-sobre-risco-da-ia/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/04/pro/bitcoin-cai-mais-de-14-apos-alerta-de-empresas-sobre-risco-da-ia/",
+        "https://an.dywa.ng/ecc.html"
+      ],
+      "tema": "Bitcoin cai mais de 14% (US$ 50.700, menor valor em dois anos) após alertas de NSA e big techs sobre criptoanálise por IA; ações da Anthropic e de cibersegurança sobem; especulação no HN sobre fraqueza em ECC de 256 bits conhecida pela NSA",
+      "data": "2026-12-04",
+      "post": "2026-12-04-bitcoin-cai-apos-alertas-sobre-criptografia-e-ia"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/04/seguranca/empresas-de-ia-terao-de-criar-controles-contra-acessos-inesperados/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/04/seguranca/empresas-de-ia-terao-de-criar-controles-contra-acessos-inesperados/",
+        "https://www.aljazeera.com/news/2026/9/29/trump-top-tech-firms-sign-accord-to-self-police-ai-development"
+      ],
+      "tema": "Acordo voluntário de segurança em IA da Casa Branca (set/2026) ganha prazos após reunião em 3/12: equipe interna e auditor externo até 31/12/2026, padrões mínimos e comitê independente até 31/1/2027 (SpaceX, Google, Meta, Nvidia, OpenAI, Anthropic)",
+      "data": "2026-12-04",
+      "post": "2026-12-04-acordo-da-casa-branca-ganha-prazos"
     }
   ]
 }
