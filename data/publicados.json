@@ -2398,6 +2398,62 @@
       "tema": "Acordo voluntário de segurança em IA da Casa Branca (set/2026) ganha prazos após reunião em 3/12: equipe interna e auditor externo até 31/12/2026, padrões mínimos e comitê independente até 31/1/2027 (SpaceX, Google, Meta, Nvidia, OpenAI, Anthropic)",
       "data": "2026-12-04",
       "post": "2026-12-04-acordo-da-casa-branca-ganha-prazos"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      ],
+      "tema": "Declaração conjunta OpenAI/Anthropic (5/12): modelos não lançados acharam fraquezas matemáticas em criptografia em uso (origem do alerta da NSA de 2/12); algoritmos não nomeados, PQC do NIST não afetada, sem relação com reticulados; migração própria para PQC no 1º semestre de 2027",
+      "data": "2026-12-05",
+      "post": "2026-12-05-openai-e-anthropic-confirmam-falhas-em-criptografia"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "urls": [
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      ],
+      "tema": "YouTube exclui música 100% gerada por IA dos repasses de receita de assinaturas (anúncios não mencionados) e lança ferramenta para artistas pedirem remoção de vozes clonadas",
+      "data": "2026-12-05",
+      "post": "2026-12-05-youtube-tira-musica-feita-so-por-ia-dos-repasses"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ],
+      "tema": "Alex Meinke (Apollo Research) diz que OpenAI limita avaliação a 'uma parte do treino de um modelo'; Mark Chen fala em descrição equivocada; Nightingale prevê relatório inconclusivo",
+      "data": "2026-12-05",
+      "post": "2026-12-05-apollo-diz-que-openai-limita-avaliacao-externa"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/ia-teria-ajudado-hackers-chineses-a-invadir-sistemas-da-cia-e-do-fbi/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/ia-teria-ajudado-hackers-chineses-a-invadir-sistemas-da-cia-e-do-fbi/"
+      ],
+      "tema": "NYT (4/12): hackers ligados à China podem ter usado o Artex para invadir sistemas da CIA (OSINT), FBI (NCIC) e Departamento de Agricultura; alcance incerto; China nega",
+      "data": "2026-12-05",
+      "post": "2026-12-05-nyt-artex-pode-ter-sido-usado-contra-cia-e-fbi"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+      ],
+      "tema": "Nvidia atrasa 10-Q (prazo até 9/12), admite fraquezas materiais de controle interno culpando a alta gestão, investiga Huang e Ajay Puri; transcrição da Câmara: Huang disse 'não me lembro' 138 vezes e 'não sei' 122",
+      "data": "2026-12-05",
+      "post": "2026-12-05-nvidia-atrasa-balanco-e-admite-falhas-de-controle"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      ],
+      "tema": "TSMC anuncia mais US$ 100 bi no Arizona na pedra fundamental da 5ª fábrica, total de US$ 265 bi; Huang ausente",
+      "data": "2026-12-05",
+      "post": "2026-12-05-tsmc-anuncia-mais-us-100-bi-no-arizona"
     }
   ]
 }
