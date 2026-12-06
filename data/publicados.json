@@ -2454,6 +2454,35 @@
       "tema": "TSMC anuncia mais US$ 100 bi no Arizona na pedra fundamental da 5ª fábrica, total de US$ 265 bi; Huang ausente",
       "data": "2026-12-05",
       "post": "2026-12-05-tsmc-anuncia-mais-us-100-bi-no-arizona"
+    },
+    {
+      "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/tecnologia/google-e-condenado-a-pagar-r-2-milhoes-por-videos-de-falsos-medicos-criados-por-ia-no-youtube-1.3809678",
+      "urls": [
+        "https://diariodonordeste.verdesmares.com.br/ultima-hora/tecnologia/google-e-condenado-a-pagar-r-2-milhoes-por-videos-de-falsos-medicos-criados-por-ia-no-youtube-1.3809678",
+        "https://www.diariodocentrodomundo.com.br/google-e-condenado-a-pagar-r-2-milhoes-por-canais-de-falsos-medicos-no-youtube/",
+        "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+      ],
+      "tema": "10ª Vara Cível de SP (juíza Andrea de Abreu) condena Google a R$ 2 mi por danos morais coletivos por canais de falsos médicos gerados por IA no YouTube (ação do IFC e IT&E); manter fora 108 endereços, derrubar clones, multa R$ 5 mil/dia; cabe recurso",
+      "data": "2026-12-06",
+      "post": "2026-12-06-google-condenado-por-falsos-medicos-de-ia-no-youtube"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "urls": [
+        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+      ],
+      "tema": "Max Spero (Pangram) diz que detector de IA não é infalível e é fraco em texto misto, após Eric S. Raymond chamar a ferramenta de golpe por flag no LessWrong; rodada de US$ 50 mi liderada pela a16z",
+      "data": "2026-12-06",
+      "post": "2026-12-06-ceo-da-pangram-admite-limites-do-detector"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/06/pro/ia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/06/pro/ia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras/"
+      ],
+      "tema": "CloudWalk (InfinitePay) vira patrocinadora máster do Palmeiras com o agente de IA Pierre na camisa: R$ 100 mi/ano por 3 temporadas (+ até R$ 20 mi/ano em bônus)",
+      "data": "2026-12-06",
+      "post": "2026-12-06-agente-pierre-da-cloudwalk-patrocina-palmeiras"
     }
   ]
 }
