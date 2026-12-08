@@ -2483,6 +2483,80 @@
       "tema": "CloudWalk (InfinitePay) vira patrocinadora máster do Palmeiras com o agente de IA Pierre na camisa: R$ 100 mi/ano por 3 temporadas (+ até R$ 20 mi/ano em bônus)",
       "data": "2026-12-06",
       "post": "2026-12-06-agente-pierre-da-cloudwalk-patrocina-palmeiras"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      ],
+      "tema": "Anthropic (changelog, 8/12) proíbe uso do Claude (Mythos 5.2, Opus 5.5, Fable 5.2) para pesquisar quebra de criptografia amplamente usada, inclusive pós-quântica e protocolos, até para o Cyber Verification Program; NYT (7/12) diz que Anthropic e OpenAI acharam falha em curvas elípticas",
+      "data": "2026-12-08",
+      "post": "2026-12-08-anthropic-proibe-claude-de-pesquisar-quebra-de-criptografia"
+    },
+    {
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "urls": [
+        "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/microsoft-sugere-proibir-empresas-privadas-de-ter-ias-perigosas/",
+        "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "https://tecnoblog.net/noticias/ia-esta-escapando-para-alem-do-nosso-controle-diz-presidente-da-microsoft/"
+      ],
+      "tema": "Brad Smith (Microsoft, 'AI safety can't wait', 8/12) propõe proibir empresas privadas de ter IA perigosa, pesquisa de alto risco em laboratórios nacionais, testes obrigatórios, KYC em nuvem e lei federal no 1º semestre de 2027",
+      "data": "2026-12-08",
+      "post": "2026-12-08-brad-smith-microsoft-pede-proibir-ia-perigosa-em-empresas"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+      ],
+      "tema": "Acusação em Nova York (8/12) contra Shuwei Shao, Wally Liaw e Steven Chang por comprar ~US$ 2,5 bi em servidores com B200/H200 para revender à Megaspeed com destino à China; ninguém da Megaspeed ou Nvidia acusado",
+      "data": "2026-12-08",
+      "post": "2026-12-08-eua-acusam-tres-homens-de-desviar-gpus-nvidia-para-megaspeed"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      ],
+      "tema": "Google lança Nano Banana 3 (8/12): isolamento de objetos, camadas, fundo transparente, SVG editável, hex/fontes, 1K/2K com upscaling a 8K; Gemini, Busca, Workspace, API paga, Flow, Adobe, Figma; sem preço nem benchmarks",
+      "data": "2026-12-08",
+      "post": "2026-12-08-google-lanca-nano-banana-3-com-camadas-e-svg"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+      ],
+      "tema": "New York Times processa a SpaceXAI (7/12) por violação de copyright no treino do Grok e por reconstruir notícias em tempo real; SpaceXAI sem comentário",
+      "data": "2026-12-08",
+      "post": "2026-12-08-new-york-times-processa-spacexai-por-grok"
+    },
+    {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "urls": [
+        "https://openai.com/index/vulnerability-response-with-ai"
+      ],
+      "tema": "OpenAI detalha NemesIIS: cadeia de falhas no .NET achada por Adam Kues (Searchlight Cyber) com Codex e Daybreak, RCE sem autenticação no Exchange, também SharePoint; CVE-2026-142748; Patch the Planet com Trail of Bits",
+      "data": "2026-12-08",
+      "post": "2026-12-08-openai-detalha-nemesiis-falha-no-dotnet-achada-com-codex"
+    },
+    {
+      "url": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
+      "urls": [
+        "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/"
+      ],
+      "tema": "OpenAI, Nvidia, Microsoft e Notion lançam o Interoperable Context (carta aberta, 7/12) para portar skills, instruções e arquivos entre agentes com base em MCP, AGENTS.md, Agent Skills e Agent Plugins; sem Google, Meta e Anthropic",
+      "data": "2026-12-08",
+      "post": "2026-12-08-openai-nvidia-microsoft-e-notion-propoem-contexto-interoperavel"
     }
   ]
 }
