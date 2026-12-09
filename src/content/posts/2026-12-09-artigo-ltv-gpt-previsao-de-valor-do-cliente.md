@@ -10,7 +10,7 @@ fontes:
   - nome: arXiv
     url: https://arxiv.org/abs/2612.11153
 rascunho: false
-editado_manualmente: false
+editado_manualmente: true
 origem: rotina
 secao: artigos
 ---
