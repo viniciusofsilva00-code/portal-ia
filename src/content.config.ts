@@ -23,6 +23,8 @@ const posts = defineCollection({
     rascunho: z.boolean().default(false),
     editado_manualmente: z.boolean().default(false),
     origem: z.enum(['rotina', 'painel']).default('painel'),
+    // 'artigos' = artigo científico (arXiv) explicado para negócios; aparece na aba Artigos.
+    secao: z.enum(['noticias', 'artigos']).default('noticias'),
   }),
 });
 

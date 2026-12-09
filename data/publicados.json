@@ -2557,6 +2557,51 @@
       "tema": "OpenAI, Nvidia, Microsoft e Notion lançam o Interoperable Context (carta aberta, 7/12) para portar skills, instruções e arquivos entre agentes com base em MCP, AGENTS.md, Agent Skills e Agent Plugins; sem Google, Meta e Anthropic",
       "data": "2026-12-08",
       "post": "2026-12-08-openai-nvidia-microsoft-e-notion-propoem-contexto-interoperavel"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11150",
+      "urls": [
+        "https://arxiv.org/abs/2612.11150"
+      ],
+      "tema": "Artigo: agentes de IA como consumidores mudam curvas de demanda (Antuérpia)",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-agentes-de-ia-compram-diferente-de-humanos"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11509",
+      "urls": [
+        "https://arxiv.org/abs/2612.11509"
+      ],
+      "tema": "Artigo: associações categoria-marca em respostas de IA a prompts reais de consumidores",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-ia-recomenda-marcas-diferentes-conforme-a-pergunta"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11474",
+      "urls": [
+        "https://arxiv.org/abs/2612.11474"
+      ],
+      "tema": "Artigo: sete empresas autônomas operadas por Claude Opus 5.5 em mercado real",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-sete-empresas-tocadas-por-agentes-de-ia"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11153",
+      "urls": [
+        "https://arxiv.org/abs/2612.11153"
+      ],
+      "tema": "Artigo: LTV-GPT, previsão generativa de lifetime value em qualquer horizonte",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-ltv-gpt-previsao-de-valor-do-cliente"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10511",
+      "urls": [
+        "https://arxiv.org/abs/2612.10511"
+      ],
+      "tema": "Artigo: Finance Last Exam, benchmark de agentes em trabalho financeiro com revisão sênior",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-agentes-de-ia-reprovam-em-trabalho-financeiro-real"
     }
   ]
 }

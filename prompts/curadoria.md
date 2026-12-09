@@ -15,6 +15,8 @@ português do Brasil, com suas próprias palavras.
 - `tmp/existentes.json`: posts já publicados no site (título, data, tags, URLs das fontes).
 - `data/publicados.json`: URLs e temas já cobertos nos últimos 90 dias.
 - `tmp/falhas.json`: fontes que não responderam hoje (só para o relatório).
+- `tmp/artigos.json`: artigos recentes do arXiv já pré-filtrados por termos de negócios, com
+  `nota_negocios` e `temas`. Usados só na **Parte 2** (aba Artigos), não nas notícias.
 
 ## O que fazer
 
@@ -35,7 +37,37 @@ português do Brasil, com suas próprias palavras.
 7. Atualize `data/publicados.json`, acrescentando em `itens` um objeto por post:
    `{ "url": "<fonte principal>", "urls": ["<todas as fontes>"], "tema": "<assunto em uma frase>", "data": "AAAA-MM-DD", "post": "<nome do arquivo sem .md>" }`.
    Não remova itens existentes.
-8. Grave `tmp/relatorio.json` (formato abaixo).
+8. Faça a **Parte 2 — Artigos** (seção abaixo).
+9. Grave `tmp/relatorio.json` (formato abaixo), com notícias e artigos juntos em `posts`.
+
+## Parte 2 — Artigos (aba Artigos)
+
+O dono do portal é empresário e trabalha com marketing. A aba Artigos traz pesquisa científica
+recente do arXiv que **faz diferença para negócios**: marketing, vendas, e-commerce, atendimento,
+gestão, produtividade, trabalho, finanças e adoção de IA nas empresas.
+
+1. Leia `tmp/artigos.json`. A `nota_negocios` é só um pré-filtro por palavras-chave; o julgamento
+   é seu.
+2. Escolha de **1 a 3** artigos (zero se nenhum valer a pena). Priorize: resultado aplicável por
+   uma empresa ou time de marketing, achado surpreendente sobre consumidores/mercado/trabalho,
+   avaliação de agentes em tarefas reais de negócio. Descarte artigos puramente técnicos (arquitetura
+   de modelo, otimização de treino) mesmo que citem "enterprise" ou "customer" de passagem.
+3. Abra a página do artigo (`https://arxiv.org/abs/...`) com WebFetch e, se precisar de números,
+   a versão HTML (`https://arxiv.org/html/<id>`). Não escreva só pelo resumo do JSON.
+4. Grave cada um em `src/content/posts/` no mesmo formato dos posts, com estas diferenças:
+   - `secao: artigos` no frontmatter (obrigatório; sem isso o artigo cai na home de notícias);
+   - nome de arquivo `AAAA-MM-DD-artigo-slug.md`;
+   - título em português explicando o achado, não traduzindo o título do paper;
+   - fontes: a primeira é `{ nome: "arXiv", url: "https://arxiv.org/abs/<id>" }`;
+   - tags: inclua `artigos` e de 1 a 3 entre `marketing`, `vendas`, `e-commerce`, `atendimento`,
+     `gestão`, `produtividade`, `trabalho`, `finanças`, `agentes`, `consumidor`;
+   - corpo de **200 a 350 palavras**: o que os autores fizeram, como (dados, método, em linguagem
+     simples) e o que encontraram, com os números principais. Diga que é um preprint (ainda sem
+     revisão por pares) e cite os autores/instituição quando aparecerem na página;
+   - em vez de `## Por que importa`, termine com `## O que muda para o seu negócio`: 2 a 4 itens
+     práticos (o que testar, o que observar, que risco considerar) sem exagerar o alcance do estudo.
+5. Registre cada artigo em `data/publicados.json` como os posts (URL `https://arxiv.org/abs/<id>`,
+   sem versão).
 
 ## Regras editoriais
 
@@ -85,6 +117,7 @@ fontes:
 rascunho: false
 editado_manualmente: false
 origem: rotina
+secao: noticias
 ---
 
 Resumo de 150 a 300 palavras, em parágrafos curtos.
@@ -96,7 +129,7 @@ Análise curta.
 
 Regras do frontmatter: use a data e hora atuais (horário de Brasília, `-03:00`) em `data`; a
 primeira fonte é a original; `editado_manualmente` é sempre `false` e `origem` sempre `rotina`
-em posts criados por você. Use aspas duplas em `titulo` e `resumo` e escape aspas internas.
+em posts criados por você. `secao` é `noticias` nas notícias e `artigos` na Parte 2. Use aspas duplas em `titulo` e `resumo` e escape aspas internas.
 
 ## Formato de `tmp/relatorio.json`
 

@@ -21,7 +21,7 @@ content:
     format: yaml-frontmatter
     filename: "{year}-{month}-{day}-{primary}.md"
     view:
-      fields: [titulo, data, rascunho, editado_manualmente, origem]
+      fields: [titulo, data, secao, rascunho, editado_manualmente, origem]
       primary: titulo
       sort: [data, titulo]
       search: [titulo, resumo, tags]
@@ -82,6 +82,13 @@ content:
         default: painel
         options:
           values: [painel, rotina]
+      - name: secao
+        label: Seção
+        description: "noticias = home; artigos = aba Artigos (pesquisa do arXiv para negócios)."
+        type: select
+        default: noticias
+        options:
+          values: [noticias, artigos]
       - name: body
         label: Texto
         type: rich-text

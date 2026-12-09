@@ -25,6 +25,14 @@ export async function postsPublicados(): Promise<Post[]> {
   return todos.sort((a, b) => b.data.data.getTime() - a.data.data.getTime());
 }
 
+export async function noticiasPublicadas(): Promise<Post[]> {
+  return (await postsPublicados()).filter((p) => p.data.secao !== 'artigos');
+}
+
+export async function artigosPublicados(): Promise<Post[]> {
+  return (await postsPublicados()).filter((p) => p.data.secao === 'artigos');
+}
+
 const fmt = new Intl.DateTimeFormat('pt-BR', {
   day: '2-digit',
   month: 'long',

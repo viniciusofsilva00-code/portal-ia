@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { dataCurta, postsPublicados, url } from '../lib/util';
+import { dataCurta, noticiasPublicadas, url } from '../lib/util';
 
-const posts = await postsPublicados();
+const posts = await noticiasPublicadas();
 const [principal, ...demais] = posts;
 const recentes = demais.slice(0, 29);
 const ultima = principal ? dataCurta(principal.data.data) : '—';

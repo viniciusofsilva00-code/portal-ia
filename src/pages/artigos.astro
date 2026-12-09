@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { artigosPublicados, dataCurta } from '../lib/util';
+
+const artigos = await artigosPublicados();
+const ultima = artigos[0] ? dataCurta(artigos[0].data.data) : '—';
+---
+<Base titulo="Artigos" descricao="Pesquisas recentes do arXiv sobre IA aplicada a negócios, marketing e gestão, explicadas em português.">
+  <section class="hero">
+    <span class="kicker">Artigos · arXiv</span>
+    <h1>Pesquisa de IA <span class="destaque">para negócios</span>.</h1>
+    <p>Artigos científicos recentes do arXiv sobre IA aplicada a empresas, marketing, vendas e gestão, explicados em português e com o que muda na prática.</p>
+    <div class="status">
+      <span>fonte: <b>arxiv.org</b></span>
+      <span>último artigo: <b>{ultima}</b></span>
+      <span>artigos: <b>{artigos.length}</b></span>
+    </div>
+  </section>
+
+  {artigos.length === 0 ? (
+    <p class="vazio">// nenhum artigo publicado ainda</p>
+  ) : (
+    <ul class="grade">
+      {artigos.map((p) => <li><Card post={p} /></li>)}
+    </ul>
+  )}
+</Base>
