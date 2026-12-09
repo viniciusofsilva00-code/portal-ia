@@ -12,6 +12,7 @@ const Titulo = destaque ? 'h2' : 'h3';
   <div class="meta">
     <time datetime={p.data.data.toISOString()}>{dataCurta(p.data.data)}</time>
     <span class="sep">/</span>{tempoLeitura(p)} min de leitura
+    {p.data.secao === 'artigos' && (<><span class="sep">/</span><span class="selo-artigo">artigo · arXiv</span></>)}
   </div>
   <Titulo class="titulo-card"><a href={url(`posts/${p.id}/`)}>{p.data.titulo}</a></Titulo>
   {p.data.resumo && <p>{p.data.resumo}</p>}

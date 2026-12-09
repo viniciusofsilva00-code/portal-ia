@@ -84,13 +84,18 @@ jobs:
           SIMULAR_FEED_INVALIDO: ${{ inputs.simular_falha == 'feed' && '1' || '' }}
         run: node scripts/coletar.mjs
 
+      - name: 1b. Coleta de artigos (arXiv, negócios)
+        id: artigos
+        continue-on-error: true
+        run: node scripts/coletar-artigos.mjs
+
       - name: Proteger posts editados manualmente
         id: protecao
         run: node scripts/proteger.mjs antes
 
       - name: 2. Curadoria (Claude)
         id: curadoria
-        if: steps.coleta.outputs.candidatos != '0'
+        if: steps.coleta.outputs.candidatos != '0' || (steps.artigos.outputs.artigos != '' && steps.artigos.outputs.artigos != '0')
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -129,7 +134,7 @@ jobs:
             echo "feito=nao" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git commit -m "noticias: ${{ steps.inicio.outputs.hoje }} (${{ steps.validacao.outputs.posts }} posts)"
+          git commit -m "noticias e artigos: ${{ steps.inicio.outputs.hoje }} (${{ steps.validacao.outputs.posts }} posts)"
           antes=$(git rev-parse HEAD)
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

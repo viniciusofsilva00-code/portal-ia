@@ -65,6 +65,13 @@ for (const p of posts) {
     if (!Array.isArray(d.fontes) || d.fontes.length === 0) erros.push('sem fontes');
     if (!/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md$/.test(p.arquivo.split('/').pop())) erros.push('nome de arquivo fora do padrão');
     if (protegido(p)) erros.push('post novo não pode nascer com editado_manualmente: true');
+    if (d.secao !== undefined && !['noticias', 'artigos'].includes(d.secao)) erros.push(`secao inválida: ${d.secao}`);
+    // Artigo do arXiv gravado sem secao cairia na home de notícias: corrige e avisa.
+    else if (d.secao !== 'artigos' && /-artigo-/.test(p.arquivo) && (d.tags || []).includes('artigos')) {
+      d.secao = 'artigos';
+      await writeFile(p.arquivo, `---\n${YAML.stringify(d)}---\n${p.corpo}`);
+      avisos.push(`secao: artigos acrescentada em ${p.arquivo}`);
+    }
   }
   if (!erros.length) {
     const fontesOk = [];

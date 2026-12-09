@@ -218,3 +218,6 @@ h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.25rem 0 .6rem; font-weight
   .card, .botao { transition: none; }
   .card:hover { transform: none; }
 }
+
+/* Selo dos posts da aba Artigos (arXiv) */
+.selo-artigo { color: var(--neon); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }

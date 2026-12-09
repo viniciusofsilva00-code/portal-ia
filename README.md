@@ -18,6 +18,16 @@ Curadoria diária de notícias de inteligência artificial em português, public
 | Fontes | `config/fontes.yml` | Lista de feeds lidos pela rotina |
 | Regras editoriais | `prompts/curadoria.md` | Instruções que o Claude segue para escolher e escrever |
 | Memória de assuntos | `data/publicados.json` | URLs e temas já publicados (90 dias), para não repetir |
+| Aba Artigos | `scripts/coletar-artigos.mjs` + `scripts/arxiv.mjs` | Busca no arXiv artigos de IA ligados a negócios/marketing, pontua relevância e entrega à curadoria (1 a 3 por dia) |
+
+### Aba Artigos (arXiv para negócios)
+
+Posts com `secao: artigos` no frontmatter saem da home e aparecem em `/artigos/`. A etapa
+**1b. Coleta de artigos** consulta a API do arXiv (categorias de IA, NLP, sociedade, IHC,
+recuperação de informação e economia, últimas 96 h), dá uma nota por termos de marketing, vendas,
+gestão, trabalho, atendimento e finanças (`TEMAS` em `scripts/arxiv.mjs`) e grava `tmp/artigos.json`.
+A curadoria escolhe de 1 a 3 e escreve em português com a seção "O que muda para o seu negócio"
+(regras na *Parte 2* de `prompts/curadoria.md`). Para testar: `node scripts/coletar-artigos.mjs`.
 
 ### Proteção dos posts que você editou
 
