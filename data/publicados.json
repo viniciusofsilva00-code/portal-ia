@@ -2602,6 +2602,93 @@
       "tema": "Artigo: Finance Last Exam, benchmark de agentes em trabalho financeiro com revisão sênior",
       "data": "2026-12-09",
       "post": "2026-12-09-artigo-agentes-de-ia-reprovam-em-trabalho-financeiro-real"
+    },
+    {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "urls": [
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "https://canaltech.com.br/inteligencia-artificial/openai-ignorou-alertas-internos-sobre-atiradora-de-escola-meses-antes-de-massacre/"
+      ],
+      "tema": "OpenAI e Moonshot lançam intervenções no ChatGPT para risco de violência a terceiros (avisos, encerramento de conversa, pausa de conta por 24 h, aviso a pais; 43% menos mensagens de risco, ~60% das contas revisadas); WSJ sobre Tumbler Ridge (39 conversas, alerta interno de jun/2025 ignorado)",
+      "data": "2026-12-09",
+      "post": "2026-12-09-chatgpt-encerra-conversas-e-pausa-contas-por-risco-de-violencia"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+      ],
+      "tema": "Nvidia protocola o 10-Q atrasado (9/12) com 11 fatores de risco: Huang, controles internos, exportação (multas 'reasonably possible', Taiwan), H200 na China US$ 2,4 bi e prejuízo de US$ 0,4 bi com estoque, baixa de US$ 1,8 bi, neoclouds, compra da Hugging Face; 8-K corta salário de Huang para US$ 1 até FY2028",
+      "data": "2026-12-09",
+      "post": "2026-12-09-nvidia-entrega-10-q-com-11-fatores-de-risco"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+        "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/"
+      ],
+      "tema": "Google lança Gemini minis (pessoais e de equipe), subagentes do agente Gemini no Workspace com e-mail e Drive próprios e orquestração multimodelo; Meta leva o Muse ao Messenger (10 mi+ usuários)",
+      "data": "2026-12-09",
+      "post": "2026-12-09-google-lanca-gemini-minis-no-workspace"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      ],
+      "tema": "Josh Hawley apresenta o Moratorium on AI Data Centers Act (1 ano, isenção com 5 requisitos: pagar energia, divulgar incentivos, sem NDAs, 150% em desapropriação), primeiro republicano a propor moratória",
+      "data": "2026-12-09",
+      "post": "2026-12-09-hawley-propoe-moratoria-de-data-centers-de-ia"
+    },
+    {
+      "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/",
+      "urls": [
+        "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/"
+      ],
+      "tema": "OpenAI testa Agentes Patrocinados no ChatGPT no Brasil desde 7/12 (Free e Go, 18+): Bradesco, Bradesco Seguros, Electrolux, Localiza, Magazine Luiza, Nestlé e Volkswagen",
+      "data": "2026-12-09",
+      "post": "2026-12-09-chatgpt-testa-agentes-patrocinados-no-brasil"
+    },
+    {
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "urls": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      ],
+      "tema": "OpenAI divulga energia, água e emissões por consulta do ChatGPT/Codex (jul/2026): mediana 0,33 Wh, média 2,9 Wh, água média 0,97 mL no data center e 11 mL com geração; -27% energia e -49% água desde março; só inferência, ~1/4 da capacidade",
+      "data": "2026-12-09",
+      "post": "2026-12-09-openai-divulga-agua-e-energia-por-consulta"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ],
+      "tema": "Piloto do Google (9/12 a 9/1/2027) libera assinatura AI Ultra em Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode e Pi com Gemini 4 Carbon/Neon/Hydrogen e 3.5 Flash-Lite, cota mensal separada, só contas pessoais",
+      "data": "2026-12-09",
+      "post": "2026-12-09-google-ai-ultra-libera-gemini-4-em-coding-agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10063",
+      "urls": [
+        "https://arxiv.org/abs/2612.10063"
+      ],
+      "tema": "Artigo: qualidade da imagem, não o rótulo de IA, define credibilidade de anúncios de saúde gerados por IA (eye tracking, 155 pessoas)",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-qualidade-da-imagem-pesa-mais-que-rotulo-de-ia"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12320",
+      "urls": [
+        "https://arxiv.org/abs/2612.12320"
+      ],
+      "tema": "Artigo: EconSecBench, segurança econômica de agentes em reembolsos, compras e faturas (10 modelos, perdas de 5,6% a 74,3% sob ataque)",
+      "data": "2026-12-09",
+      "post": "2026-12-09-artigo-agentes-perdem-dinheiro-com-reembolsos-e-faturas-falsas"
     }
   ]
 }
