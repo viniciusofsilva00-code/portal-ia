@@ -2689,6 +2689,100 @@
       "tema": "Artigo: EconSecBench, segurança econômica de agentes em reembolsos, compras e faturas (10 modelos, perdas de 5,6% a 74,3% sob ataque)",
       "data": "2026-12-09",
       "post": "2026-12-09-artigo-agentes-perdem-dinheiro-com-reembolsos-e-faturas-falsas"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      ],
+      "tema": "Huang no Comitê de Inteligência da Câmara (10/12, briefing fechado): 'end-to-end compliance business model', Nvidia retém propriedade dos sistemas em nuvens, lista de usuários finais, licença do Comércio, inspeções presenciais, Fleet Intelligence; Warner quer nova audiência em janeiro",
+      "data": "2026-12-11",
+      "post": "2026-12-11-nvidia-vai-manter-propriedade-de-sistemas-em-nuvens"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      ],
+      "tema": "Nscale pausa obras do Monarch Compute Campus (West Virginia, até 8 GW, 1,38 GW iniciais, ~1/3 para a Anthropic, até US$ 45 bi) por financiamento até 2027 e adia IPO; ligação com aviso da Nvidia sobre neoclouds no 10-Q",
+      "data": "2026-12-11",
+      "post": "2026-12-11-nscale-pausa-data-center-da-anthropic"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      ],
+      "tema": "Google lança Gemini Transcribe 1 (lote, 93 idiomas, 8 h, 8 falantes, WER 2,2% AA) e Transcribe Live 1 (streaming, 88 idiomas, 8 kHz, WER 2,6%), biasing de 1.000 termos; API, AI Studio, Cloud, app Gemini, YouTube; sem preço",
+      "data": "2026-12-11",
+      "post": "2026-12-11-google-lanca-gemini-transcribe-1"
+    },
+    {
+      "url": "https://canaltech.com.br/inteligencia-artificial/gemini-notebook-ganha-gemini-4-com-93-menos-alucinacoes-e-respostas-mais-rapidas/",
+      "urls": [
+        "https://canaltech.com.br/inteligencia-artificial/gemini-notebook-ganha-gemini-4-com-93-menos-alucinacoes-e-respostas-mais-rapidas/",
+        "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+      ],
+      "tema": "Gemini Notebook passa do Gemini 3 para o Gemini 4: Google diz 93% menos alucinações (testes internos/NotebookBench), 600 fontes, cálculo por código em planilhas, botão para desligar busca na web, Expert Intelligence (300 livros), Decisions API em breve",
+      "data": "2026-12-11",
+      "post": "2026-12-11-gemini-notebook-passa-a-usar-gemini-4"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+      ],
+      "tema": "Jeff Klingner (14 anos no Google) se demite em carta pública (whyileftgoogle.ai, 10/12) citando quebra da promessa sobre armas autônomas, contrato com o Pentágono e corrida por IA que melhora IA; Google sem resposta",
+      "data": "2026-12-11",
+      "post": "2026-12-11-engenheiro-do-google-pede-demissao-por-ritmo-da-ia"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "urls": [
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      ],
+      "tema": "Google DeepMind lança AlphaFold Kinome (sobre AlphaFold 3): prevê quinase de cada sítio de fosforilação, top 12 vs top 33 de triagens com peptídeos, 150 mi+ previsões em 6 espécies no AlphaFold Database (EMBL-EBI), validação no Crick Institute, skill no Antigravity",
+      "data": "2026-12-11",
+      "post": "2026-12-11-alphafold-kinome-preve-quinases"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/10/pro/deepseek-mira-avaliacao-de-r-14-trilhao-em-possivel-ipo-na-china/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/10/pro/deepseek-mira-avaliacao-de-r-14-trilhao-em-possivel-ipo-na-china/"
+      ],
+      "tema": "Reuters (fontes anônimas): DeepSeek prepara IPO na STAR Market de Xangai com avaliação de ~US$ 250 bi, pedido até 6/2/2027, estreia em meados de 2027; não confirmado pela empresa",
+      "data": "2026-12-11",
+      "post": "2026-12-11-deepseek-prepara-ipo-em-xangai"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15329",
+      "urls": [
+        "https://arxiv.org/abs/2612.15329"
+      ],
+      "tema": "Artigo: adoção de agentes de precificação com LLM em duopólios de Bertrand (equilíbrio de adoção mútua, 88% da margem de monopólio)",
+      "data": "2026-12-11",
+      "post": "2026-12-11-artigo-agentes-de-precificacao-com-llm-sobem-precos"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15271",
+      "urls": [
+        "https://arxiv.org/abs/2612.15271"
+      ],
+      "tema": "Artigo: Cooperation Bench, agentes de escritório falham em perguntar, esperar e informar colegas (melhor modelo 38,7%)",
+      "data": "2026-12-11",
+      "post": "2026-12-11-artigo-agentes-de-escritorio-falham-ao-lidar-com-pessoas"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13650",
+      "urls": [
+        "https://arxiv.org/abs/2612.13650"
+      ],
+      "tema": "Artigo: avaliação offline precoce de modelos de conversão com feedback atrasado rejeita o modelo melhor (Criteo; regra de decisão com erro de 2,5%)",
+      "data": "2026-12-11",
+      "post": "2026-12-11-artigo-teste-offline-rejeita-modelo-de-conversao-melhor"
     }
   ]
 }
