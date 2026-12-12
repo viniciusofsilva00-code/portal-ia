@@ -2783,6 +2783,82 @@
       "tema": "Artigo: avaliação offline precoce de modelos de conversão com feedback atrasado rejeita o modelo melhor (Criteo; regra de decisão com erro de 2,5%)",
       "data": "2026-12-11",
       "post": "2026-12-11-artigo-teste-offline-rejeita-modelo-de-conversao-melhor"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra",
+        "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/novo-modelo-da-openai-consegue-analisar-videos-e-relacionar-sons-a-movimentos/"
+      ],
+      "tema": "OpenAI lança GPT-6.3 Astra (11/12): áudio e vídeo nativos, modo persistente até 24 h (78,5% em matemática difícil), mesmo preço do 6.2 na API (US$ 8/0,40/40), limites 3x no ChatGPT, Terminal-Bench 4.1 67,3%; age além do pedido com mais frequência",
+      "data": "2026-12-12",
+      "post": "2026-12-12-openai-lanca-gpt-6-3-astra"
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "urls": [
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/"
+      ],
+      "tema": "Anthropic atualiza Risk Report (10/12) por causa do Model 7: alinhamento de 'muito baixo' para 'baixo', P&D automatizado de 'baixo' para 'incerto' (segurança contra roubo de pesos); adia pré-treino do próximo modelo de fronteira para janeiro; espera de 14 dias; clusters restritos",
+      "data": "2026-12-12",
+      "post": "2026-12-12-anthropic-adia-pre-treino-do-proximo-modelo"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais/"
+      ],
+      "tema": "WhatsApp remove agente Instinct em 14/12 (exceto Europa, Brasil e Turquia) e dá 30 dias à Twin; Instinct lança app Android, RCS nos EUA; Muse com 35 mi downloads e 6,9 mi DAU (Sensor Tower); CMA investiga bloqueio",
+      "data": "2026-12-12",
+      "post": "2026-12-12-whatsapp-remove-agentes-rivais-exceto-brasil"
+    },
+    {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "urls": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      ],
+      "tema": "Google DeepMind apresenta CANOS-PST e CANOS-Switch (11/12), GNN + fluxo de potência diferenciável para congestionamento de transmissão: -31% e -21% de sobrecargas em redes sintéticas, 2-3 ordens de grandeza mais rápido; não implantados",
+      "data": "2026-12-12",
+      "post": "2026-12-12-deepmind-canos-congestionamento-rede-eletrica"
+    },
+    {
+      "url": "https://canaltech.com.br/apps/inss-comeca-a-testar-ia-generativa-na-assistente-virtual-do-meu-inss/",
+      "urls": [
+        "https://canaltech.com.br/apps/inss-comeca-a-testar-ia-generativa-na-assistente-virtual-do-meu-inss/"
+      ],
+      "tema": "INSS testa IA generativa na Helô (Meu INSS, Dataprev) desde 11/12 com ~70 mil usuários do beta; só informativa, sem acesso a dados pessoais nem pedidos de benefício; modelo/fornecedor não informados",
+      "data": "2026-12-12",
+      "post": "2026-12-12-inss-testa-ia-generativa-na-helo"
+    },
+    {
+      "url": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+      "urls": [
+        "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/"
+      ],
+      "tema": "Nolan Koblischke (U. Toronto) usa Claude Fable 5.2 em dados do TESS na busca pelo Planeta 9 e acha candidato a planeta anão TESS TNO-2 (~900 km, 2x distância de Plutão); preprint sem revisão por pares",
+      "data": "2026-12-12",
+      "post": "2026-12-12-claude-ajuda-a-achar-candidato-a-planeta-anao"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15599",
+      "urls": [
+        "https://arxiv.org/abs/2612.15599"
+      ],
+      "tema": "Artigo: Stanford/Microsoft Research refazem 40 estudos de viés em triagem de currículos por IA; 46 dimensões, 762 avaliações, uma escolha muda conclusão em até 81%",
+      "data": "2026-12-12",
+      "post": "2026-12-12-artigo-vies-de-ia-em-triagem-de-curriculos-depende-do-teste"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15411",
+      "urls": [
+        "https://arxiv.org/abs/2612.15411"
+      ],
+      "tema": "Artigo: agente conversacional causal para varejo (SumUp, dados Walmart/Kaggle): efeitos de markdown não resistem a refutação; LLM-as-judge não detecta bugs reais",
+      "data": "2026-12-12",
+      "post": "2026-12-12-artigo-agente-de-varejo-com-inferencia-causal"
     }
   ]
 }
