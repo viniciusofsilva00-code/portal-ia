@@ -2859,6 +2859,81 @@
       "tema": "Artigo: agente conversacional causal para varejo (SumUp, dados Walmart/Kaggle): efeitos de markdown não resistem a refutação; LLM-as-judge não detecta bugs reais",
       "data": "2026-12-12",
       "post": "2026-12-12-artigo-agente-de-varejo-com-inferencia-causal"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15240",
+      "urls": [
+        "https://arxiv.org/abs/2612.15240"
+      ],
+      "tema": "Artigo: limitações dos dados de uso de IA (Anthropic, OpenAI, Microsoft, Google) para pesquisa de mercado de trabalho; 8 limitações e padrão em dois níveis (Oxford/Stanford)",
+      "data": "2026-12-13",
+      "post": "2026-12-13-artigo-dados-de-uso-de-ia-nao-servem-para-medir-empregos"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16098",
+      "urls": [
+        "https://arxiv.org/abs/2612.16098"
+      ],
+      "tema": "Artigo: CUPA (JD.com/Jilin), uplift com perfis contrafactuais de LLM para alocar reembolso a anunciantes; AUUC +136,8% offline",
+      "data": "2026-12-13",
+      "post": "2026-12-13-artigo-llm-ajuda-a-escolher-quem-recebe-incentivo"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "urls": [
+        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      ],
+      "tema": "Ex-funcionários de segurança da OpenAI e Anthropic (Weinberg, Jasmine Wang, Aicham) na Encode e com legisladores apoiam SB 27, AB 1 ASSURE Act, RAISE Act 2.0 e AI Whistleblower Protection Act",
+      "data": "2026-12-13",
+      "post": "2026-12-13-ex-funcionarios-de-seguranca-pedem-leis-contra-laboratorios"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "urls": [
+        "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      ],
+      "tema": "Forbes: Google pausa trabalho com a Mercor (rotulagem de dados) em meio a acusações de destilação por clientes chineses; Mercor nega e diz que sai da China",
+      "data": "2026-12-13",
+      "post": "2026-12-13-google-pausa-trabalho-com-a-mercor"
+    },
+    {
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "urls": [
+        "https://agentic.tracebit.com/agents-play-games/",
+        "https://cyberinsider.com/ai-hacking-agents-video-game-distraction/",
+        "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      ],
+      "tema": "Tracebit: jogos (NetHack impossível) com credencial-isca atrasam agentes de ataque na AWS: -21% objetivos, 2,7x tempo, 2x custo, 7 modelos",
+      "data": "2026-12-13",
+      "post": "2026-12-13-jogos-impossiveis-atrasam-agentes-de-ataque"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "urls": [
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      ],
+      "tema": "WSJ (via TechCrunch): OpenAI não bate maioria das metas de receita em novembro; corporativo 42% abaixo da meta, +1%/mês; consumo +6%/mês; GitHub, Jane Street e OpenRouter cortam gasto",
+      "data": "2026-12-13",
+      "post": "2026-12-13-openai-fica-abaixo-das-metas-de-receita-em-novembro"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "urls": [
+        "https://github.com/openai/math/blob/main/history.md",
+        "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/"
+      ],
+      "tema": "OpenAI publica no repositório openai/math 12 manuscritos (Schanuel, abc, Vojta, Mumford-Tate, hipótese de Riemann estendida) sem revisão independente",
+      "data": "2026-12-13",
+      "post": "2026-12-13-openai-publica-12-manuscritos-de-matematica"
+    },
+    {
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "urls": [
+        "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      ],
+      "tema": "Dan Shapiro: 'search smuggling', agentes de pesquisa (Codex, Claude Code, Antigravity) buscam o próprio palpite; 579 de 1.075 execuções, piora com mais thinking",
+      "data": "2026-12-13",
+      "post": "2026-12-13-search-smuggling-agentes-enviesam-a-busca"
     }
   ]
 }
