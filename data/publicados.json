@@ -2934,6 +2934,64 @@
       "tema": "Dan Shapiro: 'search smuggling', agentes de pesquisa (Codex, Claude Code, Antigravity) buscam o próprio palpite; 579 de 1.075 execuções, piora com mais thinking",
       "data": "2026-12-13",
       "post": "2026-12-13-search-smuggling-agentes-enviesam-a-busca"
+    },
+    {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "urls": [
+        "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+        "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      ],
+      "tema": "Anthropic Institute publica (10/12) pesquisa com 490.074 usuários do Claude em 180 países feita pelo Anthropic Interviewer: 32% pedem IA mais segura, 27% mais acesso; segurança em países ricos, preço em pobres; 76% positivos sobre a própria vida, 82% negativos sobre terceiros; 215.038 citam dependência",
+      "data": "2026-12-14",
+      "post": "2026-12-14-anthropic-entrevista-490-mil-usuarios"
+    },
+    {
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+      "urls": [
+        "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+        "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/trump-ordena-uso-de-ia-para-combater-ataques-hackers-contra-a-casa-branca/"
+      ],
+      "tema": "Trump assina NSPM-19 (11/12) 'Strengthening American Cybersecurity in the Era of Super Intelligence': agências usam IA de fronteira para inventário (30 dias), avaliação de risco (90), análise de vulnerabilidades (180) e remoção de sistemas EOL (12 meses); relatório de 60 dias sobre colaboração com empresas de IA; verbas condicionadas a práticas mínimas",
+      "data": "2026-12-14",
+      "post": "2026-12-14-trump-assina-nspm-19-ia-ciberseguranca"
+    },
+    {
+      "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
+      "urls": [
+        "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
+        "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/microsoft-alerta-havera-grande-ataque-de-ia-em-60-dias/"
+      ],
+      "tema": "Brad Smith (Microsoft) diz à Fortune (10/12) que acidente de IA em infraestrutura crítica (água, alimentos, energia) pode ocorrer nos próximos dois meses ('60 dias' é paráfrase); 'tempestade perfeita'; proposta de 'fronteira soberana'",
+      "data": "2026-12-14",
+      "post": "2026-12-14-brad-smith-preve-acidente-de-ia-em-infraestrutura"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/ceo-da-anthropic-diz-que-ia-e-imprevisivel-e-cobra-lideres-do-setor/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/ceo-da-anthropic-diz-que-ia-e-imprevisivel-e-cobra-lideres-do-setor/",
+        "https://www.arabnews.pk/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3009660"
+      ],
+      "tema": "Dario Amodei no 60 Minutes (CBS, exibido 13/12, entrevistador Ross Douthat): líderes de chips e software tradicional não entendem a imprevisibilidade da IA; sobre Huang e Zuckerberg, 'People like that'; Time Pessoa do Ano 2026",
+      "data": "2026-12-14",
+      "post": "2026-12-14-amodei-diz-que-lideres-de-chips-nao-entendem-ia"
+    },
+    {
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "urls": [
+        "https://www.sid.ai/research/llm-output-vs-human-text"
+      ],
+      "tema": "SID Research (14/11, viral no HN em 13/12): ~225 quatrilhões de tokens de LLM em 2026, 14,65 quatrilhões de saída; equivale à web pública indexada (~602 tri tokens) a cada 15 dias; premissas largas (China, intervalo 15 a 62 dias)",
+      "data": "2026-12-14",
+      "post": "2026-12-14-ia-gera-uma-web-publica-a-cada-15-dias"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17588",
+      "urls": [
+        "https://arxiv.org/abs/2612.17588"
+      ],
+      "tema": "Artigo: Agreement Trap (Emory/NYU), triagem que concorda demais com o avaliador humano pode ser pior que sorteio; 799 mil candidaturas, 3.608 vagas, 26% de probabilidade média de piora em 355 vagas",
+      "data": "2026-12-14",
+      "post": "2026-12-14-artigo-triagem-que-concorda-demais-com-o-recrutador"
     }
   ]
 }
