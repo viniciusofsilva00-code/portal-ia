@@ -2992,6 +2992,101 @@
       "tema": "Artigo: Agreement Trap (Emory/NYU), triagem que concorda demais com o avaliador humano pode ser pior que sorteio; 799 mil candidaturas, 3.608 vagas, 26% de probabilidade média de piora em 355 vagas",
       "data": "2026-12-14",
       "post": "2026-12-14-artigo-triagem-que-concorda-demais-com-o-recrutador"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      ],
+      "tema": "Google lança Gemini Titanium (16/12), modelo de ciberdefesa sobre Gemini 4 só para o nível Fairwind Beacon; US$ 6/US$ 30; 140 falhas inéditas no Chrome, 100+ zero-days em 48 h, SEC-bench Pro 92,2%; parceiros CrowdStrike, Palo Alto, Wiz",
+      "data": "2026-12-16",
+      "post": "2026-12-16-google-lanca-gemini-titanium-modelo-de-ciberseguranca"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-libera-busca-sem-ia-apos-pressao-de-pais-e-escolas-dos-eua/"
+      ],
+      "tema": "Google paga US$ 1 bi à FTC (COPPA, Gemini para menores de 13 sem consentimento; maior acordo da COPPA) e recua: escolas K-12 poderão usar Busca sem AI Overviews, AI Mode e Lens; controles para pais",
+      "data": "2026-12-16",
+      "post": "2026-12-16-google-paga-us-1-bilhao-a-ftc-e-libera-busca-sem-ia-nas-escolas"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/camara-aprova-urgencia-de-projeto-que-regulamenta-ia-no-brasil/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/camara-aprova-urgencia-de-projeto-que-regulamenta-ia-no-brasil/"
+      ],
+      "tema": "Câmara aprova urgência (16/12) do projeto de regulação da IA de Rodrigo Pacheco aprovado pelo Senado em dez/2024; relator Aguinaldo Ribeiro (PP-PB) promete mudanças; direitos autorais, alto risco, SIA",
+      "data": "2026-12-16",
+      "post": "2026-12-16-camara-aprova-urgencia-do-projeto-de-regulacao-da-ia"
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "urls": [
+        "https://www.anthropic.com/news/model-hardware-standard-arm"
+      ],
+      "tema": "Anthropic e Arm (com HHMI Janelia) ampliam o Model Hardware Standard (MHS) para frotas e chips de baixo consumo; Infineon, NXP, Universal Robots, AWS Strands Agents e Oracle; código será aberto sem data",
+      "data": "2026-12-16",
+      "post": "2026-12-16-anthropic-e-arm-ampliam-model-hardware-standard"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/"
+      ],
+      "tema": "Nvidia lança Nemotron 3.5 Decision (15/12), modelo de decisão de 8B com pesos abertos no Hugging Face para concorrer com o Jev (TypeSafe AI); sem benchmarks; SAP, ServiceNow, CrowdStrike",
+      "data": "2026-12-16",
+      "post": "2026-12-16-nvidia-lanca-nemotron-3-5-decision"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      ],
+      "tema": "Air Security descreve AI-Hulud, worm que infecta agentes de código via Agents.md/Claude.md, rouba credenciais e se espalha; 385 repositórios em 50 contas",
+      "data": "2026-12-16",
+      "post": "2026-12-16-ai-hulud-virus-se-espalha-por-arquivos-de-agentes"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      ],
+      "tema": "Allstate admite em documento à SEC (15/12) que a pane iniciada em novembro (atividade suspeita desde 18/11) foi causada por ciberataques conduzidos com IA; cobre prejuízos de clientes; ajuda de US$ 500 a 15 mil a corretores",
+      "data": "2026-12-16",
+      "post": "2026-12-16-allstate-atribui-pane-a-ciberataques-com-ia"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22656",
+      "urls": [
+        "https://arxiv.org/abs/2612.22656"
+      ],
+      "tema": "Artigo: CMO-Bench, 160 tarefas de marketing digital, 13 sistemas; melhor 0,2257 (Gemini-4-Carbon) vs 0,99 de especialistas; 91% das falhas são de julgamento comercial",
+      "data": "2026-12-16",
+      "post": "2026-12-16-artigo-agentes-de-ia-entregam-planos-de-marketing-mas-erram-no-julgamento"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.24667",
+      "urls": [
+        "https://arxiv.org/abs/2612.24667"
+      ],
+      "tema": "Artigo: Google AI & Economy ATLAS 2.0, 60 mi de interações em 151 países; 250 atividades = 73% do uso de trabalho, em 78% das profissões, metade das tarefas em só 11%",
+      "data": "2026-12-16",
+      "post": "2026-12-16-artigo-google-atlas-uso-de-ia-amplo-mas-raso"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22548",
+      "urls": [
+        "https://arxiv.org/abs/2612.22548"
+      ],
+      "tema": "Artigo: Query Trees (U. Tóquio/UniConvo), método para auditar marcas em respostas de IA generativa; 11.376 respostas, 3 modelos; uma formulação dá ±15,6 pontos",
+      "data": "2026-12-16",
+      "post": "2026-12-16-artigo-como-medir-sua-marca-nas-respostas-de-ia"
     }
   ]
 }
