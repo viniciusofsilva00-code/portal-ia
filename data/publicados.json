@@ -3166,6 +3166,62 @@
       "tema": "Artigo: Confidently Noncompliant (Fakhreddine): injeção em anúncio de hotel faz Llama-3.1-8B desviar em 87-91% das tarefas; entropia semântica não detecta (AUROC 0,29-0,49), juiz LLM com requisitos detecta (0,81-0,83)",
       "data": "2026-12-17",
       "post": "2026-12-17-artigo-agente-confiante-nao-e-agente-leal"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "urls": [
+        "https://openai.com/index/meet-skydive/",
+        "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/chatgpt-agora-controla-o-computador-entenda-os-riscos-envolvidos/"
+      ],
+      "tema": "OpenAI lança Skydive (14/12): computer use em tempo real no ChatGPT para macOS, 17x/26x mais rápido (Default/Fastest), OSWorld 2.1 de ~11 para ~2 min; Pro fora de EEE/UK/Suíça e Business Premium; cotas de 2,7 a 25 h/semana",
+      "data": "2026-12-17",
+      "post": "2026-12-17-openai-lanca-skydive-controle-do-computador-em-tempo-real"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/"
+      ],
+      "tema": "Juiz Brendan Shannon aprova (16/12) venda da Character.AI à Smirks and Pangs (Octave) por US$ 24,7 mi e rejeita Blackrand (Justin Sun, US$ 40 mi); conversas dependem de aval e devem excluir menores; Disney propõe US$ 20 mi por licença",
+      "data": "2026-12-17",
+      "post": "2026-12-17-justica-aprova-venda-da-character-ai-por-us-24-7-milhoes"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
+        "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/"
+      ],
+      "tema": "NYT (16/12): 14 de 21 grupos de ransomware usam IA (ChatGPT, Claude, DeepSeek); Anubis usou agente para achar fotos íntimas de pacientes do Cameron Regional Medical Center (Missouri), resgate de US$ 800 mil recusado, 5.468 afetados; Emperador",
+      "data": "2026-12-17",
+      "post": "2026-12-17-nyt-grupos-de-ransomware-usam-chatgpt-claude-e-deepseek"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+      ],
+      "tema": "Ação de procuradores-gerais (RI, KY, NM, NH) contra Alphabet, Anthropic, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot e Z.ai com base em leis existentes (nuisance, negligência, atividade anormalmente perigosa, COPPA); pede avaliadores aprovados pelo tribunal, >=10% de computação para segurança e <=10% para capacidades",
+      "data": "2026-12-17",
+      "post": "2026-12-17-procuradores-gerais-pedem-suspensao-de-ia-de-fronteira"
+    },
+    {
+      "url": "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/",
+      "urls": [
+        "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/"
+      ],
+      "tema": "Adobe libera (16/12) opção para desligar IA generativa no Photoshop 28.1, Lightroom 10.1 e Lightroom Classic 16.1; não afeta plugins nem metadados; Illustrator/InDesign em jan/2027, Premiere/After Effects entre mar e jun",
+      "data": "2026-12-17",
+      "post": "2026-12-17-adobe-permite-desligar-ia-generativa-no-photoshop-e-lightroom"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.23319",
+      "urls": [
+        "https://arxiv.org/abs/2612.23319"
+      ],
+      "tema": "Artigo: valor do capital de dados de 3.541 empresas listadas nos EUA (1995-2025): US$ 345 bi em 2025 (1,4% do valor), dados existentes valem 3,17x o custo de mão de obra e 1,57x o custo total (Anmut/Cambridge/Dauphine)",
+      "data": "2026-12-17",
+      "post": "2026-12-17-artigo-dados-valem-mais-que-o-custo-de-produzi-los"
     }
   ]
 }
