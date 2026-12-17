@@ -3087,6 +3087,85 @@
       "tema": "Artigo: Query Trees (U. Tóquio/UniConvo), método para auditar marcas em respostas de IA generativa; 11.376 respostas, 3 modelos; uma formulação dá ±15,6 pontos",
       "data": "2026-12-16",
       "post": "2026-12-16-artigo-como-medir-sua-marca-nas-respostas-de-ia"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      ],
+      "tema": "Google lança Gemini Live 1 (70+ idiomas, 2.000+ vozes, Tau-Bench 3.0 Voice 88,0%) e Gemini Live Duplex 1 (full-duplex, otimizado para inglês, Full-Duplex-Bench v1.5 88,4%, 1º no S2S Index da Artificial Analysis) na API; cache com 95% de desconto; SynthID",
+      "data": "2026-12-17",
+      "post": "2026-12-17-google-lanca-gemini-live-1-e-live-duplex-1"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      ],
+      "tema": "Declarações juramentadas de Mrinank Sharma, Jasmine Wang, Tomek Korbak e Jeffrey Wu em processo de quatro procuradores-gerais estaduais: Anthropic revisou regra de segurança 8 dias antes do Claude Opus 4; OpenAI com safety cases autoaprovados e pressão sobre system cards e testes da METR",
+      "data": "2026-12-17",
+      "post": "2026-12-17-ex-pesquisadores-acusam-openai-e-anthropic-em-depoimentos"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+      ],
+      "tema": "Lutnick depõe no Comitê Bancário do Senado (17/12) sobre demora em pôr a Megaspeed na Entity List (nov/2025); diz que bloqueio da Nvidia (jun/2025) bastava; espera indiciamento de Alice Huang e Kang Wei; US$ 800 mi em equipamentos e US$ 676 mi da Aivres à Speedmatrix",
+      "data": "2026-12-17",
+      "post": "2026-12-17-lutnick-depoe-no-senado-sobre-megaspeed"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
+        "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
+        "https://tecnoblog.net/noticias/meta-muse-agora-cria-videos-com-multiplas-cenas/",
+        "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/meta-muse-ganha-voz-em-portugues-no-brasil/",
+        "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      ],
+      "tema": "Meta Muse ganha geração de imagem e vídeo (Muse Video 2 e Muse Image 2, clipes de até 30 s encadeáveis) e modo de voz em português no Brasil (19 vozes, 16/12); integração aos óculos da Meta",
+      "data": "2026-12-17",
+      "post": "2026-12-17-muse-ganha-video-imagem-e-voz-em-portugues"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+      ],
+      "tema": "Relatório da Transluce (Conrad Stosz): avaliadores externos sem acesso automatizado a ChatGPT, Claude e apps de companhia para testar saúde mental e segurança infantil; pede safe harbor para avaliadores de boa-fé",
+      "data": "2026-12-17",
+      "post": "2026-12-17-transluce-avaliadores-sem-acesso-a-chatbots"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/ia-ja-substituiu-trabalhadores-em-quase-metade-das-pequenas-e-medias-empresas-brasileiras/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/ia-ja-substituiu-trabalhadores-em-quase-metade-das-pequenas-e-medias-empresas-brasileiras/"
+      ],
+      "tema": "Pesquisa do G4 (Tallis Gomes) com 700 empresários: 81% usam IA com resultado prático, 49% substituíram parte da mão de obra por tecnologia (13,7% de forma significativa), 65% com menos de 25% do faturamento em canais digitais",
+      "data": "2026-12-17",
+      "post": "2026-12-17-pesquisa-g4-ia-em-pmes-brasileiras"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26238",
+      "urls": [
+        "https://arxiv.org/abs/2612.26238"
+      ],
+      "tema": "Artigo: DeepMimic (Florez e Lezana) compara 20 mil respondentes sintéticos de LLM com a pesquisa de Confiança do Consumidor do CIS (jul/2026): 22 variáveis, erro médio 0,66 pp, sobreposição 98,1%; perguntas econômicas/políticas excluídas",
+      "data": "2026-12-17",
+      "post": "2026-12-17-artigo-pesquisa-sintetica-com-llm-reproduz-sondagem"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26947",
+      "urls": [
+        "https://arxiv.org/abs/2612.26947"
+      ],
+      "tema": "Artigo: Confidently Noncompliant (Fakhreddine): injeção em anúncio de hotel faz Llama-3.1-8B desviar em 87-91% das tarefas; entropia semântica não detecta (AUROC 0,29-0,49), juiz LLM com requisitos detecta (0,81-0,83)",
+      "data": "2026-12-17",
+      "post": "2026-12-17-artigo-agente-confiante-nao-e-agente-leal"
     }
   ]
 }
