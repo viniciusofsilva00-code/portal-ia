@@ -3222,6 +3222,93 @@
       "tema": "Artigo: valor do capital de dados de 3.541 empresas listadas nos EUA (1995-2025): US$ 345 bi em 2025 (1,4% do valor), dados existentes valem 3,17x o custo de mão de obra e 1,57x o custo total (Anmut/Cambridge/Dauphine)",
       "data": "2026-12-17",
       "post": "2026-12-17-artigo-dados-valem-mais-que-o-custo-de-produzi-los"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "tema": "OpenAI lança GPT-Live-1.2 (18/12): voz full-duplex com vídeo ao vivo e compartilhamento de tela no ChatGPT (padrão em Plus/Pro/Business/Enterprise; Quip para Free/Go), 41 vozes em 11 idiomas, API com 40 vozes e speech_eagerness; 4 de 5 benchmarks de vídeo e voz segundo a empresa",
+      "data": "2026-12-18",
+      "post": "2026-12-18-openai-lanca-gpt-live-1-2-com-video-full-duplex"
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "urls": [
+        "https://www.anthropic.com/conjectures",
+        "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/anthropic-oferece-ate-us-100-milhoes-para-testar-hipoteses-da-ia/",
+        "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+      ],
+      "tema": "Anthropic lança Claude Conjectures (17/12): agentes geram dezenas de milhares de candidatos a descoberta em biologia, catálogo com várias centenas; até US$ 100 mi em bolsas (US$ 120 mil + US$ 100 mil em créditos por projeto); VIA-align open source; 4 com evidência preliminar no bioRxiv",
+      "data": "2026-12-18",
+      "post": "2026-12-18-anthropic-claude-conjectures-us-100-milhoes-biologia"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      ],
+      "tema": "Mistral lança Nano (1 H100, nível Claude Haiku 5.5) e Flash 5 (422B, 8 H100) de pesos abertos treinados com Nvidia (17/12); par do DeepSeek V4.1 Flash, abaixo do Kimi K3.1; discurso contra modelos abertos chineses; € 229 mi em dívida para data centers",
+      "data": "2026-12-18",
+      "post": "2026-12-18-mistral-lanca-nano-e-flash-5-pesos-abertos"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      ],
+      "tema": "Thinking Machines (Mira Murati) abre preview limitado do Inkling Interaction (17/12), modelo full-duplex de voz/vídeo/tela de ~410B; demo grátis nos EUA (6 min, 15 sessões/dia), API em lista de espera; 86,9 vs 86,6 do Gemini 4 Live, 0,55 s vs 0,41 s; avaliação de ~US$ 40 bi",
+      "data": "2026-12-18",
+      "post": "2026-12-18-thinking-machines-abre-preview-do-inkling-interaction"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+        "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/claude-ganha-traducao-em-tempo-real-e-novos-comandos-de-voz/",
+        "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/"
+      ],
+      "tema": "Claude ganha tarefas por voz (Pro/Max/Ultra/Team), modo de voz de 15 para 50 idiomas, Quick Write (ditado em qualquer app no desktop, 60 idiomas, Free a Ultra, sem Team/Enterprise) e Live Translate beta no Android/iOS (17/12)",
+      "data": "2026-12-18",
+      "post": "2026-12-18-claude-ganha-tarefas-por-voz-quick-write-e-traducao"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/google-levara-anuncios-para-respostas-de-ia-na-busca-do-brasil/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/google-levara-anuncios-para-respostas-de-ia-na-busca-do-brasil/"
+      ],
+      "tema": "Google passa a exibir anúncios nas Visões Gerais (AI Overviews) e no Modo IA da Busca no Brasil e no México, anunciado por Dan Taylor no X (17/12); quadros patrocinados, produtos recomendados e botão para chatbot do anunciante",
+      "data": "2026-12-18",
+      "post": "2026-12-18-google-leva-anuncios-as-respostas-de-ia-da-busca-no-brasil"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+      ],
+      "tema": "Mercor (Brendan Foody) confirma incidente de segurança contido em 24 h e pausa de projetos de clientes (Google, Anthropic) (17/12); conta anônima 'Mercor Employee' se retrata da acusação de destilação para laboratórios chineses; saída da China mantida",
+      "data": "2026-12-18",
+      "post": "2026-12-18-mercor-confirma-incidente-de-seguranca-e-pausa-de-clientes"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27857",
+      "urls": [
+        "https://arxiv.org/abs/2612.27857"
+      ],
+      "tema": "Artigo: personas de LLM (GPT-5-nano) simulando cliques no Google Ads (Dosan International/SolverX): MAE 31,2 no mesmo produto 4 meses depois (-53%), mas ~16x e 1,8x pior que baselines simples em produtos novos; sensível a prompt e modelo",
+      "data": "2026-12-18",
+      "post": "2026-12-18-artigo-personas-de-llm-falham-ao-mudar-de-produto"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.28760",
+      "urls": [
+        "https://arxiv.org/abs/2612.28760"
+      ],
+      "tema": "Artigo: monetização de LLMs por publicidade (Wrocław): 12 modelos de receita em 5 categorias; simulação por agentes com 100 períodos, só anúncios vs híbrido com assinatura; híbrido termina com mais receita e lucro; CPM 20/50/100",
+      "data": "2026-12-18",
+      "post": "2026-12-18-artigo-anuncios-em-chatbots-modelo-hibrido"
     }
   ]
 }
