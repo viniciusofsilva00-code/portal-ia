@@ -3309,6 +3309,92 @@
       "tema": "Artigo: monetização de LLMs por publicidade (Wrocław): 12 modelos de receita em 5 categorias; simulação por agentes com 100 períodos, só anúncios vs híbrido com assinatura; híbrido termina com mais receita e lucro; CPM 20/50/100",
       "data": "2026-12-18",
       "post": "2026-12-18-artigo-anuncios-em-chatbots-modelo-hibrido"
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "urls": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      ],
+      "tema": "Anthropic (Sam McCandlish, 18/12) bloqueia no próximo Opus pedidos de pesquisa em pré-treino de LLMs (dados, tokenizers, arquiteturas, otimizadores, escalonamento) com fallback para modelo anterior; treino desde o Fable 5.2 para não passar do Opus 5.5 em P&D de LLMs; modelos internos sem limite; ações sobem ~15%",
+      "data": "2026-12-19",
+      "post": "2026-12-19-anthropic-bloqueia-pesquisa-de-pre-treino-no-proximo-opus"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/"
+      ],
+      "tema": "Google lança Gemini Helium (18/12), substitui o Hydrogen após ~5 semanas; US$ 1,50/US$ 7,50, contexto 1M; AA Index 55 vs 50; app, API, AI Studio, Antigravity, Enterprise, Modo IA para Pro/Ultra; nomes sem número de versão",
+      "data": "2026-12-19",
+      "post": "2026-12-19-google-lanca-gemini-helium"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/18/pro/openai-muda-comando-da-seguranca-apos-conflitos-entre-pesquisadores/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/18/pro/openai-muda-comando-da-seguranca-apos-conflitos-entre-pesquisadores/"
+      ],
+      "tema": "WSJ (via Olhar Digital): OpenAI devolve equipes de segurança (Saachi Jain) a Mark Chen, revertendo reorganização de julho sob Mia Glaese; Reuters: pesquisa interna com 94 pesquisadores, 51% de acerto sobre ações do Codex, decisões de planejamento 16x",
+      "data": "2026-12-19",
+      "post": "2026-12-19-openai-devolve-seguranca-a-mark-chen"
+    },
+    {
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "urls": [
+        "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+      ],
+      "tema": "Google Research apresenta Cogentic (18/12), sistema multiagente sobre Gemini para descoberta de provas: Erdős–Hajnal para caminhos, Nash aproximado 1/5, fatoração LN[1/3], log-rank, compressão de amostras; verificação humana ou Lean 4",
+      "data": "2026-12-19",
+      "post": "2026-12-19-google-cogentic-provas-matematicas-com-gemini"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
+        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      ],
+      "tema": "Skydive (controle do computador do ChatGPT) chega ao Windows (18/12); promoção de 60 min/semana para Plus e Business Standard até 2/1/2027",
+      "data": "2026-12-19",
+      "post": "2026-12-19-skydive-chega-ao-windows"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "urls": [
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/google-e-pressionado-a-permitir-que-usuarios-desliguem-recursos-de-ia/"
+      ],
+      "tema": "EFF pede ao Google opção de desligar IA na Busca para todos, após acordo com a FTC para escolas, e lança extensão Just the Links (Google e Bing)",
+      "data": "2026-12-19",
+      "post": "2026-12-19-eff-pede-opcao-de-desligar-ia-na-busca-do-google"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.28759",
+      "urls": [
+        "https://arxiv.org/abs/2612.28759"
+      ],
+      "tema": "Artigo: agente único otimizado vs sistemas multiagente (Cambridge/Google Cloud AI Research); com Sonnet 5 e Gemini 3.8 Flash o SAS empata ou vence, até 3x mais barato; MAS só ganha em modelos antigos e num caso do AutomationBench",
+      "data": "2026-12-19",
+      "post": "2026-12-19-artigo-agente-unico-bate-multiagente"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27733",
+      "urls": [
+        "https://arxiv.org/abs/2612.27733"
+      ],
+      "tema": "Artigo: Unauthorized Entitlement Consumption em agentes de compra (Hagverdiyev); cupons proibidos em 24/24 sob minimização de custo; prompt não resolve; gate determinístico previne 349/349",
+      "data": "2026-12-19",
+      "post": "2026-12-19-artigo-agentes-de-compra-gastam-cupons-sem-autorizacao"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.29231",
+      "urls": [
+        "https://arxiv.org/abs/2612.29231"
+      ],
+      "tema": "Artigo: estudantes se afastam de carreiras expostas à IA (Google DeepMind e outros); PISA 59 países, Computação de 6,2% para 4,7% (2022-2025); candidaturas em 20 países ~20% abaixo de 2022 em 2026",
+      "data": "2026-12-19",
+      "post": "2026-12-19-artigo-estudantes-fogem-de-carreiras-expostas-a-ia"
     }
   ]
 }
