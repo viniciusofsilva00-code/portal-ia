@@ -3454,6 +3454,103 @@
       "tema": "Artigo: AdMuse Video (Tencent), agente que produz vídeo publicitário replicando estrutura de anúncios; 14,5 vs 37,4 min, nota 3,71 vs 3,45 (juiz IA), 62,3% dos votos humanos; 30 mil sessões, sem medir conversão",
       "data": "2026-12-20",
       "post": "2026-12-20-artigo-agente-da-tencent-produz-video-publicitario"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/",
+        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "https://tecnoblog.net/noticias/anthropic-turbina-claude-com-modelos-que-entendem-melhor-imagens/"
+      ],
+      "tema": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 (21/12): artefato 3D Builds, Unity como teste, Sonnet acha 94% vs 65% de erros em 540 páginas; preços mantidos US$ 4/20 e 2/10; Sonnet 5.6 padrão no Free; 2x limites até 3/1; bloqueio de pesquisa em pré-treino (<0,1% das sessões) e fallback em bio/ciber/cripto",
+      "data": "2026-12-22",
+      "post": "2026-12-22-anthropic-lanca-claude-opus-5-6-e-sonnet-5-6"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/"
+      ],
+      "tema": "OpenAI lança Voyager (21/12), programa de acesso antecipado a modelos não lançados, começando pelo GPT-Ada; parceiros AMD, Shopify, Epic Games; contratos de nove dígitos (Axios); conta de hardware de US$ 100 mi para US$ 28 mi; recorde no Vals RSI; Noam Brown; sem avaliação independente",
+      "data": "2026-12-22",
+      "post": "2026-12-22-openai-voyager-acesso-antecipado-ao-gpt-ada"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      ],
+      "tema": "OpenAI lança GPT-6.2 Cyber no Daybreak Red (21/12) para red teaming, afrouxa guardrails para profissionais de segurança, amplia Daybreak Blue e cria Daybreak for Cryptography; supera GPT-6.3 Astra, Gemini Titanium e Claude Mythos 5.2 no ExploitBench Plus; ensaio de Satya Nadella (20/12) critica laboratórios e propõe modelo defensor a preço de computação",
+      "data": "2026-12-22",
+      "post": "2026-12-22-openai-libera-gpt-6-2-cyber-para-defensores"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ],
+      "tema": "Post apagado do Google Cloud (Cloud Networking, 'Make your website AI crawler ready with Cloud CDN') admitia que busca com IA leva 'far fewer people' aos sites e que o 'contrato' com crawlers está quebrando; Google fala em 'lapso editorial'; contexto Penske/juiz Mehta",
+      "data": "2026-12-22",
+      "post": "2026-12-22-google-cloud-admite-queda-de-cliques-com-busca-por-ia"
+    },
+    {
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "urls": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      ],
+      "tema": "Google DeepMind (Kohli e Popa, 21/12) apresenta agente de supervisão de segurança híbrido (determinístico + IA) com vereditos Allow/Ask/Deny para agentes; 4x menos ataques que monitor só de IA, ~3x menos injeções (Gray Swan), ~99% das ações sem interrupção; Antigravity Auto mode e app Gemini",
+      "data": "2026-12-22",
+      "post": "2026-12-22-deepmind-agente-de-supervisao-de-seguranca-para-agentes"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "urls": [
+        "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/india-investiga-meta-por-bloquear-agentes-rivais-de-ia-no-whatsapp/"
+      ],
+      "tema": "Together We Fight Society protocola na CCI (Índia) queixa de 505 páginas para barrar o Muse no WhatsApp enquanto a Meta bloquear assistentes rivais; CMA (Reino Unido) e Comissão Europeia já deram ordens provisórias; Cade abriu processo formal no Brasil",
+      "data": "2026-12-22",
+      "post": "2026-12-22-india-pede-bloqueio-do-muse-no-whatsapp"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "urls": [
+        "https://mistral.ai/news/mistral-discovery/"
+      ],
+      "tema": "Mistral anuncia Mistral Discovery (22/12), equipe de descoberta científica com CNRS, INRIA, CERN, ASML, Samsung e Polytechnique; Flash 5 e Nano resolvem 11/12 do Putnam; IMO 2026 42/42 por <US$ 1; Nano passa ouro da IMO por ~US$ 2; CritPt v2 ~53,5%",
+      "data": "2026-12-22",
+      "post": "2026-12-22-mistral-discovery-equipe-de-pesquisa-cientifica"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32963",
+      "urls": [
+        "https://arxiv.org/abs/2612.32963"
+      ],
+      "tema": "Artigo: assistente de código com IA em 7.074 equipes de empresa global de tecnologia (jan/2024-mai/2025); +7% releases, +92% submissões e pedidos de revisão; ganho cresce com diferença de fuso entre júnior e sênior, não com distância física (Jin, Wu, Yue, Tam, Ye)",
+      "data": "2026-12-22",
+      "post": "2026-12-22-artigo-assistente-de-codigo-encurta-fuso-horario"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.33059",
+      "urls": [
+        "https://arxiv.org/abs/2612.33059"
+      ],
+      "tema": "Artigo: estudo de diário de 90 dias com 15 empreendedores de e-commerce e co-fundador de IA (Mira, Gemini 3.1 Flash), 10.486 mensagens; delegam fornecedor e conversão, retêm preço, marca e valores; barreiras: mundo físico, capital social, contexto (Adaptive Machines/HKUST)",
+      "data": "2026-12-22",
+      "post": "2026-12-22-artigo-15-lojistas-abrem-e-commerce-com-co-fundador-de-ia"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.34869",
+      "urls": [
+        "https://arxiv.org/abs/2612.34869"
+      ],
+      "tema": "Artigo: revisão teórica (Abbasi/Mirnezami) sobre marketing para agentes de compra; promoção pode aumentar escolha e reduzir pedidos autorizados quando a oferta é difícil de verificar; 17 estudos codificados, 6 proposições não testadas, exemplo ilustrativo -80/+40 por mil",
+      "data": "2026-12-22",
+      "post": "2026-12-22-artigo-promover-produto-para-agente-de-compras-pode-reduzir-vendas"
     }
   ]
 }
