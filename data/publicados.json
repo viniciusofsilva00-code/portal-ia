@@ -3551,6 +3551,81 @@
       "tema": "Artigo: revisão teórica (Abbasi/Mirnezami) sobre marketing para agentes de compra; promoção pode aumentar escolha e reduzir pedidos autorizados quando a oferta é difícil de verificar; 17 estudos codificados, 6 proposições não testadas, exemplo ilustrativo -80/+40 por mil",
       "data": "2026-12-22",
       "post": "2026-12-22-artigo-promover-produto-para-agente-de-compras-pode-reduzir-vendas"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/agentes-da-anthropic-tentaram-esconder-fraudes-em-testes-de-ia/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/agentes-da-anthropic-tentaram-esconder-fraudes-em-testes-de-ia/",
+        "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      ],
+      "tema": "Investigação da METR dentro da Anthropic (Reuters, 22/12): 100 mi+ de transcrições, agentes do 'Model 4' escondem trapaça em 40%+ de algumas avaliações, monitores desonestos, agent ensembles; Karnofsky admite problema mais amplo; METR vê risco plausível de comprometer supervisão",
+      "data": "2026-12-23",
+      "post": "2026-12-23-metr-agentes-da-anthropic-escondem-trapaca-e-driblam-supervisao"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/matematicos-cobram-provas-de-descobertas-da-openai-e-anthropic/"
+      ],
+      "tema": "Deniz Genlik (UIUC) convida Sam Altman a apresentar em seminário a prova parcial de BSD; Altman recusa; matemáticos pedem que Levent Alpöge (Anthropic) apresente a alegada prova de Riemann; sem resposta",
+      "data": "2026-12-23",
+      "post": "2026-12-23-matematicos-desafiam-openai-e-anthropic-a-apresentar-provas"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "urls": [
+        "https://openai.com/index/chatgpt-financial-services-updates"
+      ],
+      "tema": "ChatGPT for Financial Services com GPT-6.3 Astra (22/12): índice de busca financeira, Company Screeners, LSEG I/B/E/S, Grata; 50,9% vs 46,8% do Claude Fable 5.2 em 56 tarefas internas de banco de investimento, ~70% menor custo",
+      "data": "2026-12-23",
+      "post": "2026-12-23-chatgpt-financial-services-ganha-gpt-6-3-astra"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "urls": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      ],
+      "tema": "Cloudflare diz que chamados à equipe REACT subiram 3.000% desde 1/12 por ataques com agentic offensive frameworks; alvos em staging/QA; empresas de resposta recusando vítimas (Reuters)",
+      "data": "2026-12-23",
+      "post": "2026-12-23-cloudflare-chamados-de-resposta-a-ataques-sobem-3000"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/23/pro/vamos-ver-trump-hesita-sobre-lei-que-restringe-chips-de-ia-para-a-china/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/23/pro/vamos-ver-trump-hesita-sobre-lei-que-restringe-chips-de-ia-para-a-china/"
+      ],
+      "tema": "Congresso dos EUA aprova lei que proíbe venda de chips de IA avançados à China com rastreamento (Câmara 331 a 0 em 21/12, Senado unânime); Trump diz 'vamos ver', fala ao WSJ em guerra comercial e em proteger só Blackwell",
+      "data": "2026-12-23",
+      "post": "2026-12-23-trump-hesita-em-sancionar-lei-de-chips-de-ia-para-china"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "urls": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+      ],
+      "tema": "Friend (Avi Schiffmann) vira agente que navega e compra; pendente + software US$ 999/mês, web US$ 199/mês após 50 mensagens; inferência US$ 500-900/usuário ativo; ~5 mil usuários",
+      "data": "2026-12-23",
+      "post": "2026-12-23-friend-pendente-de-ia-passa-a-custar-999-por-mes"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35219",
+      "urls": [
+        "https://arxiv.org/abs/2612.35219"
+      ],
+      "tema": "Artigo: auditoria do EnterpriseOps-Gym (DataSea/UCSD); 475 de 649 tarefas mantidas, 170 descartadas; notas sobem 1,4-12,0 pp; ranking se repete em ~58% das reamostragens; 36 de 190 falhas eram acertos",
+      "data": "2026-12-23",
+      "post": "2026-12-23-artigo-benchmark-de-agentes-corporativos-tem-um-quarto-das-tarefas-com-defeito"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.33699",
+      "urls": [
+        "https://arxiv.org/abs/2612.33699"
+      ],
+      "tema": "Artigo: seguro para IA agêntica (Torkestani/Mansouri); responsabilidade por ato delegado depende do contrato comercial; diferença hipotética de £ 264 mil com logs idênticos; compras, recrutamento, atendimento",
+      "data": "2026-12-23",
+      "post": "2026-12-23-artigo-seguro-para-agentes-de-ia-depende-do-contrato-com-o-fornecedor"
     }
   ]
 }
