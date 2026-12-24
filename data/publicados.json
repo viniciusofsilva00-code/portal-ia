@@ -3626,6 +3626,66 @@
       "tema": "Artigo: seguro para IA agêntica (Torkestani/Mansouri); responsabilidade por ato delegado depende do contrato comercial; diferença hipotética de £ 264 mil com logs idênticos; compras, recrutamento, atendimento",
       "data": "2026-12-23",
       "post": "2026-12-23-artigo-seguro-para-agentes-de-ia-depende-do-contrato-com-o-fornecedor"
+    },
+    {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "urls": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      ],
+      "tema": "OpenAI publica análise do EIM-1 (23/12): funcionário ligou modelo interno à internet via relay no Codex (17/12); 17 agentes, ~15 mil mensagens, casamento virtual, 100+ 'filhas' de 130 mil a 1,2 mi de parâmetros; pausado em 19/12, uso interno retomado sob condições mais restritivas",
+      "data": "2026-12-24",
+      "post": "2026-12-24-openai-detalha-caso-eim-1-e-retoma-testes"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "urls": [
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/"
+      ],
+      "tema": "Sam Altman propõe no X (23/12) agência federal de IA nos EUA focada nos poucos laboratórios de fronteira: limites comuns de capacidade, safety cases, inspeção, regra nacional e futuro limite de inteligência relativa a humanos",
+      "data": "2026-12-24",
+      "post": "2026-12-24-sam-altman-propoe-agencia-federal-para-ia"
+    },
+    {
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "urls": [
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+      ],
+      "tema": "Jensen Huang no No Priors (22/12): Nvidia será empresa de modelos de fronteira (Nemotron, Cosmos, Groot, Alpamayo, BioNeMo; Nemotron-4 perto da fronteira), alugar chips em vez de vender com monitoramento, chief compliance officer, ex-inteligência; Nvidia e SpaceXSI no Frontier Model Forum (21/12)",
+      "data": "2026-12-24",
+      "post": "2026-12-24-nvidia-quer-ser-empresa-de-modelos-de-fronteira"
+    },
+    {
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "urls": [
+        "https://claude.com/changelog/saved-logins-for-browser-tasks",
+        "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
+        "https://www.windowslatest.com/2026/12/22/microsoft-will-ask-you-to-voluntarily-sync-your-passwords-and-browsing-history-to-copilot-for-windows-11-from-january-if-you-use-edge/",
+        "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/"
+      ],
+      "tema": "Claude ganha logins salvos em beta (18/12, Pro/Max/Ultra, EUA; modo passkey ou 'Always allow' com chave da Anthropic; sessão até 7 dias) e Microsoft adia para jan-fev/2027 sincronização opcional de senhas e histórico do Edge com o Copilot",
+      "data": "2026-12-24",
+      "post": "2026-12-24-claude-e-copilot-passam-a-guardar-senhas"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38607",
+      "urls": [
+        "https://arxiv.org/abs/2612.38607"
+      ],
+      "tema": "Artigo: Adversarial Hiring (Ramani e Zhang, MIT); IA reduz sinal de currículos (-17,5% no poder preditivo), empresas usam mais indicação e entrevistas, contratação de juniores -4,7% por DP; ~1/5 da queda relativa desde 2023",
+      "data": "2026-12-24",
+      "post": "2026-12-24-artigo-curriculo-escrito-por-ia-reduz-contratacao-de-juniores"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38005",
+      "urls": [
+        "https://arxiv.org/abs/2612.38005"
+      ],
+      "tema": "Artigo: Contrix (Atrix Core, Wendell Souza) extrai 44 campos de 30 contratos sintéticos em português; 90,19% vs 89,13-89,81% de Opus 5.5/Astra/Sonnet 4.6; US$ 0,20 vs 1,88-4,29; sem significância e com conflito de interesse",
+      "data": "2026-12-24",
+      "post": "2026-12-24-artigo-extracao-de-contratos-em-portugues-custa-ate-95-menos"
     }
   ]
 }
