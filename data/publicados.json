@@ -3686,6 +3686,54 @@
       "tema": "Artigo: Contrix (Atrix Core, Wendell Souza) extrai 44 campos de 30 contratos sintéticos em português; 90,19% vs 89,13-89,81% de Opus 5.5/Astra/Sonnet 4.6; US$ 0,20 vs 1,88-4,29; sem significância e com conflito de interesse",
       "data": "2026-12-24",
       "post": "2026-12-24-artigo-extracao-de-contratos-em-portugues-custa-ate-95-menos"
+    },
+    {
+      "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks",
+      "urls": [
+        "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks",
+        "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+        "https://olhardigital.com.br/2026/12/25/reviews/oculos-inteligentes-da-meta-entram-na-mira-de-governos-por-privacidade/"
+      ],
+      "tema": "Tribunal de Amsterdã (24/12, kort geding, Offlimits/The Firewall/Consumentenbond) proíbe venda dos óculos com câmera da Meta na Holanda e uso das gravações para treinar IA; € 100 mil/dia a partir de 18/1, teto € 10 mi; EssilorLuxottica isenta; Meta vai recorrer",
+      "data": "2026-12-25",
+      "post": "2026-12-25-justica-holandesa-proibe-venda-dos-oculos-da-meta"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/25/seguranca/ataque-cibernetico-expoe-dados-de-860-mil-viajantes-na-coreia-do-sul/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/25/seguranca/ataque-cibernetico-expoe-dados-de-860-mil-viajantes-na-coreia-do-sul/",
+        "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/"
+      ],
+      "tema": "Invasão da plataforma de declarações do Serviço Alfandegário da Coreia do Sul (detectada 22/12, Reuters 25/12) expõe ~860 mil viajantes; uso de IA não confirmado",
+      "data": "2026-12-25",
+      "post": "2026-12-25-ataque-a-alfandega-da-coreia-do-sul-expoe-860-mil-viajantes"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/"
+      ],
+      "tema": "WSJ (via Olhar Digital): Apple com capex de US$ 2 bi num trimestre contra US$ 200 bi+ de Amazon/Meta/Microsoft/Google; 35x lucro esperado vs 17x S&P 500; US$ 1,1 tri devolvidos a acionistas; Moffett vs Ives sobre agentes",
+      "data": "2026-12-25",
+      "post": "2026-12-25-apple-gasta-pouco-em-ia-e-ganha-do-mercado"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39877",
+      "urls": [
+        "https://arxiv.org/abs/2612.39877"
+      ],
+      "tema": "Artigo: momento de uso de IA no trabalho (UC Berkeley/eBay); survey 251 (65,4% creem em pensar antes, 73,7% usam o tempo todo); experimento 103 em 4 condições; qualidade 4,71-5,08 vs 2,77; IA o tempo todo reduz engajamento, autoria e diversidade",
+      "data": "2026-12-25",
+      "post": "2026-12-25-artigo-usar-ia-o-tempo-todo-melhora-a-entrega-e-reduz-o-engajamento"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39960",
+      "urls": [
+        "https://arxiv.org/abs/2612.39960"
+      ],
+      "tema": "Artigo: LLMs locais num Mac M4 Pro 48 GB (Kazakh-British Technical University); 55/56 vs 56/56 de Opus 5.5/GPT-6 Astra; TTFT 0,19-0,35 s vs 0,86-2,30; 32k tokens 70-89 s vs 2,0-3,7; nuvem US$ 1,81 total",
+      "data": "2026-12-25",
+      "post": "2026-12-25-artigo-mac-com-modelo-local-chega-perto-da-nuvem-em-tarefas-curtas"
     }
   ]
 }
