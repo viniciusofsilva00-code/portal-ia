@@ -3734,6 +3734,35 @@
       "tema": "Artigo: LLMs locais num Mac M4 Pro 48 GB (Kazakh-British Technical University); 55/56 vs 56/56 de Opus 5.5/GPT-6 Astra; TTFT 0,19-0,35 s vs 0,86-2,30; 32k tokens 70-89 s vs 2,0-3,7; nuvem US$ 1,81 total",
       "data": "2026-12-25",
       "post": "2026-12-25-artigo-mac-com-modelo-local-chega-perto-da-nuvem-em-tarefas-curtas"
+    },
+    {
+      "url": "https://docs.inference.coop/",
+      "urls": [
+        "https://docs.inference.coop/",
+        "https://docs.inference.coop/guides/models/",
+        "https://docs.inference.coop/guides/pricing/"
+      ],
+      "tema": "Inference Cooperative (Nathan Schneider/Metagov, lançada set/2026) no HN: chat e API governados pelos membros, a partir de US$ 5/mês com US$ 15 de crédito; 12 modelos de chat em Tinfoil (TEE), GreenPT e Regolo; gateway na Suíça sem logs de prompt; revisão de governança acima de 250 membros",
+      "data": "2026-12-25",
+      "post": "2026-12-25-inference-cooperative-ia-gerida-pelos-usuarios"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/papa-leao-xiv-faz-alerta-sobre-avancos-da-tecnologia-em-missa-de-natal-recuperemos-a-consciencia-do-que-significa-ser-humano/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/papa-leao-xiv-faz-alerta-sobre-avancos-da-tecnologia-em-missa-de-natal-recuperemos-a-consciencia-do-que-significa-ser-humano/"
+      ],
+      "tema": "Papa Leão XIV cita IA na missa de Natal e na Urbi et Orbi (25/12): progresso técnico só é positivo com o ser humano como critério; critica submeter a vida a interesses econômicos; 'despertar de nossas consciências'",
+      "data": "2026-12-25",
+      "post": "2026-12-25-papa-leao-xiv-cita-ia-na-missa-de-natal"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.40448",
+      "urls": [
+        "https://arxiv.org/abs/2612.40448"
+      ],
+      "tema": "Artigo: impacto da licença MIT + NO CLAUDE (MITNC-1.0) nas compras corporativas (Accentrust/Duke/UMass); 24.736 arquivos, 32 pacotes publicados, 823 de 893 repositórios anteriores à licença; limiares ilustrativos ~2% (duas rotas) e ~8% (trocar fornecedor); efeito depende de padronização em scanners",
+      "data": "2026-12-25",
+      "post": "2026-12-25-artigo-licenca-que-exclui-claude-pesa-pouco-hoje-nas-compras-das-empresas"
     }
   ]
 }
