@@ -3763,6 +3763,51 @@
       "tema": "Artigo: impacto da licença MIT + NO CLAUDE (MITNC-1.0) nas compras corporativas (Accentrust/Duke/UMass); 24.736 arquivos, 32 pacotes publicados, 823 de 893 repositórios anteriores à licença; limiares ilustrativos ~2% (duas rotas) e ~8% (trocar fornecedor); efeito depende de padronização em scanners",
       "data": "2026-12-25",
       "post": "2026-12-25-artigo-licenca-que-exclui-claude-pesa-pouco-hoje-nas-compras-das-empresas"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "urls": [
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      ],
+      "tema": "TechCrunch (Rebecca Bellan, 25/12) chama de 'pace-quitting' ao menos 16 saídas desde fev/2026 de OpenAI, Anthropic e Google DeepMind pelo ritmo da IA (Sharma, Achiam, Benton, Engels, Kirsch, Robinson, Nanda; Wang/Korbak/Balesni demitidos em out após incidente do Hugging Face); destinos METR, Encode, Coefficient Giving",
+      "data": "2026-12-26",
+      "post": "2026-12-26-techcrunch-lista-16-saidas-de-pesquisadores-por-ritmo-da-ia"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/"
+      ],
+      "tema": "WSJ via Olhar Digital: OpenAI é ~metade da carteira de contratos futuros da Oracle (S&P); Oracle com US$ 34 bi em caixa, complexos Texas/Michigan ~US$ 90 bi; OpenAI planeja US$ 750 bi até 2030, queima ~US$ 40 bi em 2027 (The Information), receita ~20% abaixo da meta, rodada de ~US$ 11 bi",
+      "data": "2026-12-26",
+      "post": "2026-12-26-oracle-depende-da-openai-para-pagar-expansao-em-ia"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/"
+      ],
+      "tema": "Guardian via Olhar Digital: crawlers de IA sobrecarregam arquivos britânicos (Oxford +900% em 5 anos, 500 mil req em 7 min; Wellcome 2,5 mi em 4 dias; legislation.gov.uk de 500 mil para ~2 bi/mês); National Archives cogita bloquear países como China, Índia e Brasil",
+      "data": "2026-12-26",
+      "post": "2026-12-26-crawlers-de-ia-derrubam-sites-de-arquivos-e-bibliotecas"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38114",
+      "urls": [
+        "https://arxiv.org/abs/2612.38114"
+      ],
+      "tema": "Artigo: RC-PTO (Gopalakrishnan, Achan e outros) aloca exibições de benefícios de assinatura no e-commerce por efeito causal no GMV de 90 dias; semissintético 8 benefícios x 4 segmentos; 83,5% do oráculo vs 54,2% engajamento (+54%) e 60% correlacional (+39%); shortfall 0,56% para 0,20%",
+      "data": "2026-12-26",
+      "post": "2026-12-26-artigo-otimizar-cliques-desperdica-verba-de-beneficios-no-e-commerce"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37828",
+      "urls": [
+        "https://arxiv.org/abs/2612.37828"
+      ],
+      "tema": "Artigo: 'A Tell Is Not a Cartel' (Pandey e Murthy, independentes); duopólio com agentes de RL; controles de paciência zero deixam os mesmos rastros informacionais (0,78 vs 0,45 nats, índice de conluio -0,13); vantagem cai de 0,29 para 0,04; preço informativo não prova conluio algorítmico",
+      "data": "2026-12-26",
+      "post": "2026-12-26-artigo-preco-de-algoritmo-que-revela-demanda-nao-prova-cartel"
     }
   ]
 }
