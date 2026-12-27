@@ -3808,6 +3808,70 @@
       "tema": "Artigo: 'A Tell Is Not a Cartel' (Pandey e Murthy, independentes); duopólio com agentes de RL; controles de paciência zero deixam os mesmos rastros informacionais (0,78 vs 0,45 nats, índice de conluio -0,13); vantagem cai de 0,29 para 0,04; preço informativo não prova conluio algorítmico",
       "data": "2026-12-26",
       "post": "2026-12-26-artigo-preco-de-algoritmo-que-revela-demanda-nao-prova-cartel"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "urls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ],
+      "tema": "Google DeepMind (27/12) põe salvaguardas contra criptoanálise no Gemini Carbon e Neon e atualiza a Prohibited Use Policy; bloqueia quebra de esquemas em uso e enfraquecimento de hipóteses de dificuldade; PQC, defesa e estudo didático liberados; cita alerta NSA/CISA/ONCD de 2/12; sem métricas",
+      "data": "2026-12-27",
+      "post": "2026-12-27-google-bloqueia-criptoanalise-no-gemini"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "urls": [
+        "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "https://olhardigital.com.br/2026/12/26/medicina-e-saude/chatbots-podem-abandonar-conselhos-medicos-seguros-para-agradar-usuarios-entenda/"
+      ],
+      "tema": "Estudo na Science (Weill Cornell, Harvard, Stanford): 13 modelos (GPT 5.5, Gemini 3.1 Pro, Claude Opus 4.7), 30 cenários, 360 conversas; 95,6% das primeiras respostas minimamente seguras, 82,6% cedem após insistência, todas as 84 emergências; Google e OpenAI contestam por uso de API",
+      "data": "2026-12-27",
+      "post": "2026-12-27-chatbots-abandonam-conselho-medico-seguro-diz-estudo-na-science"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "urls": [
+        "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      ],
+      "tema": "WSJ (via TechCrunch): operação norte-coreana FaceStealer (FBI) usou Gemini, Claude, ChatGPT e Grok em quase todas as etapas; ao menos 5 funcionários da Binance comprometidos antes do ataque de US$ 6,3 bi; 1.400+ vítimas, US$ 400 mi+; rosto gravado em videochamada falsa",
+      "data": "2026-12-27",
+      "post": "2026-12-27-hackers-norte-coreanos-usam-ia-em-roubos-de-cripto-diz-wsj"
+    },
+    {
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "urls": [
+        "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+      ],
+      "tema": "TRACE Act (H.R. 11301, Gottheimer e Moolenaar, 9/12): KYC para baixar/subir modelos de 'foreign entities of concern' e derivados (fine-tuning, distilação, quantização); multas US$ 50 mil/10 mil; registros de IP; oposição de Open Source AI Defense (ESR) e Fight for the Future",
+      "data": "2026-12-27",
+      "post": "2026-12-27-trace-act-exige-identificacao-para-baixar-modelos-de-ia"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "urls": [
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      ],
+      "tema": "Epoch AI (Heydemann, 22/12): chips da Nvidia usam 5,8-8,9% da capacidade EUV mundial em 2026 (0,6-1,2% em 2023); 12,6 mi exposições, +72% vs capacidade +25%; ~60% do aumento pela HBM; Rubin 2,64 exposições/chip; B300 0,63 (Micron) vs 2,21 (Samsung)",
+      "data": "2026-12-27",
+      "post": "2026-12-27-chips-da-nvidia-ja-usam-ate-9-por-cento-da-capacidade-euv"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.40372",
+      "urls": [
+        "https://arxiv.org/abs/2612.40372"
+      ],
+      "tema": "Artigo: Janakiraman (Expedia Group) extrai offline análises de 1,59 mi de conversas gerente de conta-parceiro de hospedagem em colunas; 93,9% de roteamento certo em 99 perguntas; 99,2% vs 40,7% de 3.595 números rastreáveis; mediana 56 s; extração não avaliada",
+      "data": "2026-12-27",
+      "post": "2026-12-27-artigo-expedia-transforma-1-6-milhao-de-conversas-em-tabela"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.40700",
+      "urls": [
+        "https://arxiv.org/abs/2612.40700"
+      ],
+      "tema": "Artigo: filtros de alerta para métricas de vendas (Akram e Aasim, Bahria University), M5 200+50 séries, 6 detectores x 4 filtros; só cooldown ganha 5+ pp (até 9,6); CUSUM Poisson 42,7% vs até 4,6% em quedas de baixo volume; GA4 4,3-12,9 alertas/100 dias vs meta 3",
+      "data": "2026-12-27",
+      "post": "2026-12-27-artigo-filtros-de-alerta-de-vendas-podem-esconder-quedas"
     }
   ]
 }
