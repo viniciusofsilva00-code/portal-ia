@@ -3872,6 +3872,45 @@
       "tema": "Artigo: filtros de alerta para métricas de vendas (Akram e Aasim, Bahria University), M5 200+50 séries, 6 detectores x 4 filtros; só cooldown ganha 5+ pp (até 9,6); CUSUM Poisson 42,7% vs até 4,6% em quedas de baixo volume; GA4 4,3-12,9 alertas/100 dias vs meta 3",
       "data": "2026-12-27",
       "post": "2026-12-27-artigo-filtros-de-alerta-de-vendas-podem-esconder-quedas"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/28/pro/china-ameaca-revidar-lei-de-chips-dos-estados-unidos/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/28/pro/china-ameaca-revidar-lei-de-chips-dos-estados-unidos/",
+        "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      ],
+      "tema": "Trump diz (Truth Social, 27/12) que não assina a lei de chips de IA para a China (S. 6088) mas deixa virar lei sem sanção (prazo 1/1); mensagem a republicanos via Axios fala em 'World War III' e ataque a Taiwan 'inevitable'; Mao Ning promete 'contramedidas resolutas'; SK Hynix -3,7%, Samsung -2,7%",
+      "data": "2026-12-28",
+      "post": "2026-12-28-trump-deixa-lei-de-chips-virar-lei-sem-assinatura"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/28/pro/openai-diz-que-sua-ia-desvendou-enigma-de-um-milhao-de-dolares/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/28/pro/openai-diz-que-sua-ia-desvendou-enigma-de-um-milhao-de-dolares/",
+        "https://github.com/openai/math/pull/11"
+      ],
+      "tema": "OpenAI publica (27/12, PR 11 do openai/math) oito manuscritos de 25/12 com Lean afirmando a fórmula completa de BSD para variedades abelianas sobre corpos de números; Andrew Sutherland (MIT) com 70 de 88 verificações aprovadas; ressalvas fora do Lean; Clay acompanha",
+      "data": "2026-12-28",
+      "post": "2026-12-28-openai-diz-ter-provado-a-conjectura-de-birch-e-swinnerton-dyer-completa"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/"
+      ],
+      "tema": "Projeto de lei nacional de IA da China (81 artigos, cinco frentes, regras para 'IA-chave') começa primeira leitura no Comitê Permanente da APN em 28/12 (Xinhua); texto integral não divulgado; aprovação esperada até fim de 2027 (NPC Observer)",
+      "data": "2026-12-28",
+      "post": "2026-12-28-china-inicia-analise-da-primeira-lei-nacional-de-ia"
+    },
+    {
+      "url": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
+      "urls": [
+        "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/"
+      ],
+      "tema": "Política de privacidade do PlayStation (em vigor desde 29/9/2026, aviso por e-mail só no Natal) passa a prever uso de dados pessoais (gameplay, telemetria, mensagens) para treinar IA/ML; sem opt-out descrito; Sony Brasil não comentou",
+      "data": "2026-12-28",
+      "post": "2026-12-28-playstation-passa-a-prever-uso-de-dados-para-treinar-ia"
     }
   ]
 }
