@@ -3911,6 +3911,70 @@
       "tema": "Política de privacidade do PlayStation (em vigor desde 29/9/2026, aviso por e-mail só no Natal) passa a prever uso de dados pessoais (gameplay, telemetria, mensagens) para treinar IA/ML; sem opt-out descrito; Sony Brasil não comentou",
       "data": "2026-12-28",
       "post": "2026-12-28-playstation-passa-a-prever-uso-de-dados-para-treinar-ia"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+        "https://olhardigital.com.br/2026/12/29/seguranca/hackers-roubam-codigo-de-dois-modelos-de-ia-do-google-durante-o-natal/",
+        "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      ],
+      "tema": "Google (Adkins/Betz, 29/12): invasor usou falha em credencial de funcionário para copiar código do Gemini 4 Hydrogen e Carbon de ambiente de testes isolado em 24-25/12; sem sinal de adulteração ou acesso a dados; não diz se pesos foram levados; comunicado à SEC; Mistral relatou incidente em ambientes de teste dois dias antes",
+      "data": "2026-12-29",
+      "post": "2026-12-29-google-diz-que-invasor-copiou-codigo-do-gemini-4-hydrogen-e-carbon"
+    },
+    {
+      "url": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
+      "urls": [
+        "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
+        "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      ],
+      "tema": "Anthropic remove do Claude Desktop o módulo Umber Finch (achado pelo LiteLoaderCC): teste antifraude de 15 a 27/12 em <10% das contas desktop, 153 consultas e 136 campos (hardware, VPN, antivírus, contagem de teclado/mouse); correção na versão 20.3155.2; dados serão apagados; apps móveis tinham código parecido",
+      "data": "2026-12-29",
+      "post": "2026-12-29-anthropic-remove-umber-finch-do-claude-desktop"
+    },
+    {
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "urls": [
+        "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "https://olhardigital.com.br/2026/12/29/pro/musk-altman-e-zuckerberg-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia/",
+        "https://www.thewrap.com/media-platforms/politics/ai-leaders-congress-testify-elon-musk-sam-altman-february-2027/"
+      ],
+      "tema": "Frank Pallone anuncia (29/12) audiência do Comitê de Energia e Comércio da Câmara em 9/2/2027 com Amodei, Pichai, Zuckerberg, Altman e Musk sobre regras para IA; confirmação de presença não detalhada",
+      "data": "2026-12-29",
+      "post": "2026-12-29-pallone-marca-audiencia-com-cinco-ceos-de-ia-em-9-de-fevereiro"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "urls": [
+        "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+        "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/"
+      ],
+      "tema": "Codex Cloud ganha (28/12) preview interativo de apps de iPhone/iPad no navegador para Plus, Pro e Business; subconjunto do SwiftUI, sem Android/Watch; compilar, assinar e instalar ainda exige Mac com Xcode",
+      "data": "2026-12-29",
+      "post": "2026-12-29-codex-cloud-mostra-preview-de-apps-de-iphone-sem-mac"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42986",
+      "urls": [
+        "https://arxiv.org/abs/2612.42986"
+      ],
+      "tema": "Artigo: Eckardt (Warwick) e Geiecke (LSE), 769 trabalhadores dos EUA entrevistados por IA (Claude Opus 5.5); 51% usam IA em ao menos uma tarefa-chave, 57% em no máximo 10%; 3,5% com tarefa totalmente automatizada; motivos tempo 65%, qualidade 57%, capacidade 49%; restrições como motivo principal 25%",
+      "data": "2026-12-29",
+      "post": "2026-12-29-artigo-entrevistas-com-769-trabalhadores-mostram-alcance-da-ia"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.44931",
+      "urls": [
+        "https://arxiv.org/abs/2612.44931"
+      ],
+      "tema": "Artigo: Sun Yat-sen/JD.com (AAAI 2027) gera imagens de anúncio de busca considerando 128 produtos coexibidos; A/B de 7 dias no JD.com, 10 mil produtos, CTR 9,04% vs 8,41% (+7,49%), GPT-Image com contexto +3,57%; base ContextAd com 22 mi de cliques",
+      "data": "2026-12-29",
+      "post": "2026-12-29-artigo-imagem-de-anuncio-que-considera-concorrentes-aumenta-ctr"
     }
   ]
 }
