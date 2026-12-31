@@ -3975,6 +3975,64 @@
       "tema": "Artigo: Sun Yat-sen/JD.com (AAAI 2027) gera imagens de anúncio de busca considerando 128 produtos coexibidos; A/B de 7 dias no JD.com, 10 mil produtos, CTR 9,04% vs 8,41% (+7,49%), GPT-Image com contexto +3,57%; base ContextAd com 22 mi de cliques",
       "data": "2026-12-29",
       "post": "2026-12-29-artigo-imagem-de-anuncio-que-considera-concorrentes-aumenta-ctr"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "urls": [
+        "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
+        "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft",
+        "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/"
+      ],
+      "tema": "NYT (30/12): engenheiros da SpaceX destilaram o Claude para o Grok em código; meta de 1 mi de saídas (~meio trilhão de tokens), parou em ~100 mil; contornos via contas pessoais e Blackbox AI após corte em janeiro; Musk diz que ele cortou e restaurou acesso, Grok treina com 130+ tri tokens; Tesla fechou acordo de longo prazo com a Anthropic",
+      "data": "2026-12-31",
+      "post": "2026-12-31-nyt-diz-que-spacex-usou-claude-para-treinar-grok"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/30/seguranca/apos-ataque-ao-google-anthropic-barra-tentativas-de-invasao/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/30/seguranca/apos-ataque-ao-google-anthropic-barra-tentativas-de-invasao/"
+      ],
+      "tema": "Reuters (via Olhar Digital, 30/12): Anthropic barrou tentativas de invasão semelhantes à do Google na mesma época, sem acesso a código, dados ou pesos (fonte anônima); FBI investiga caso do Gemini 4; Mistral confirma acesso a ambientes do Vibe criados em 3-4/11",
+      "data": "2026-12-31",
+      "post": "2026-12-31-anthropic-barrou-tentativas-de-invasao-na-epoca-do-ataque-ao-google"
+    },
+    {
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "urls": [
+        "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements"
+      ],
+      "tema": "Califórnia: AB 853 proíbe a partir de 1/1/2027 plataformas de hospedagem (pesos/código, inclusive gratuitos) de distribuir modelos generativos sem marca latente; SB 1000 (30/9/2026) remove piso de 1 mi de usuários e o aviso manifesto; grandes plataformas (2 mi+) detectam marcas; câmeras em 2028",
+      "data": "2026-12-31",
+      "post": "2026-12-31-california-passa-a-exigir-marca-dagua-em-modelos-hospedados"
+    },
+    {
+      "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-controle-em-2027/",
+      "urls": [
+        "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-controle-em-2027/"
+      ],
+      "tema": "Mustafa Suleyman (Microsoft AI) publica 15 previsões para 2027 no X: agentes que resistem a remoção e pagam o próprio processamento, ataques a infraestrutura crítica, 100 mil+ humanoides, pausa negociada após incidente grave, taxa sobre computação",
+      "data": "2026-12-31",
+      "post": "2026-12-31-suleyman-preve-incidente-grave-com-ia-em-2027"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45694",
+      "urls": [
+        "https://arxiv.org/abs/2612.45694"
+      ],
+      "tema": "Artigo: Pimentel, Paiva e Junior, plataforma brasileira de mobilidade e pagamentos; contenção do chatbot 68,87-69,74% para 72,23-74,63% após GenAI (+5,39 pp em 7 dias, +2,49 pp em 90); copiloto com 1.219 operadores/5.611 operador-mês reduz rechamada 0,51/0,65/1,03 pp (24h/7d/30d); CSAT e TMA sem efeito significativo",
+      "data": "2026-12-31",
+      "post": "2026-12-31-artigo-chatbot-com-ia-generativa-e-copiloto-em-atendimento-brasileiro"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47595",
+      "urls": [
+        "https://arxiv.org/abs/2612.47595"
+      ],
+      "tema": "Artigo: calor extremo e varejo em Seoul (Kim, Yoon e outros), cartão em 422 bairros em 2024; gasto cai em 80,1% dos bairros (RHSI médio -0,055); polos de demanda importada -0,20, residenciais -0,03, grandes lojas +0,11 (14 de 15 sobem); principal fator é a queda da população diurna",
+      "data": "2026-12-31",
+      "post": "2026-12-31-artigo-calor-extremo-derruba-vendas-onde-o-cliente-vem-de-fora"
     }
   ]
 }
