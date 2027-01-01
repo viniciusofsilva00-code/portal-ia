@@ -4033,6 +4033,53 @@
       "tema": "Artigo: calor extremo e varejo em Seoul (Kim, Yoon e outros), cartão em 422 bairros em 2024; gasto cai em 80,1% dos bairros (RHSI médio -0,055); polos de demanda importada -0,20, residenciais -0,03, grandes lojas +0,11 (14 de 15 sobem); principal fator é a queda da população diurna",
       "data": "2026-12-31",
       "post": "2026-12-31-artigo-calor-extremo-derruba-vendas-onde-o-cliente-vem-de-fora"
+    },
+    {
+      "url": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
+      "urls": [
+        "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      ],
+      "tema": "Axios via Olhar Digital/The Verge: Anthropic admite envio inadvertido à Sift (antifraude) de títulos de conversas, projetos e arquivos de jun/2024 a dez/2026, e localização em alguns celulares; IDs de dispositivo/conta; remoção do Glistening Summit; Codex desktop da OpenAI enviava código não salvo mesmo com coleta desligada (erro de jun/2026)",
+      "data": "2027-01-01",
+      "post": "2027-01-01-anthropic-admite-envio-de-titulos-e-localizacao-a-sift"
+    },
+    {
+      "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
+      "urls": [
+        "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/"
+      ],
+      "tema": "Detalhes do projeto de lei de IA da China (81 artigos) via Guardian/Olhar Digital: poderes para desligar, bloquear acesso, multar empresas e funcionários e destruir sistemas em riscos extremos; sem auditoria independente pré-lançamento; segunda leitura possível em abril de 2027",
+      "data": "2027-01-01",
+      "post": "2027-01-01-projeto-de-lei-de-ia-da-china-preve-desligar-e-destruir-sistemas"
+    },
+    {
+      "url": "https://burkeholland.github.io/posts/im-done-with-software/",
+      "urls": [
+        "https://burkeholland.github.io/posts/im-done-with-software/",
+        "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/"
+      ],
+      "tema": "Burke Holland (Microsoft, Copilot CLI) publica 'I'm done with software' (29/12): tudo virou prompt, habilidades de engenharia 'em grande parte inúteis', modelos locais bons o bastante em seis meses; exceções para apps grandes e software regulado",
+      "data": "2027-01-01",
+      "post": "2027-01-01-dev-do-copilot-cli-diz-que-engenharia-de-software-perdeu-valor"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49494",
+      "urls": [
+        "https://arxiv.org/abs/2612.49494"
+      ],
+      "tema": "Artigo: Xi Chu (Trine University); 2.219 escolhas de GPT-4o-mini, Claude Sonnet e Gemini Flash entre marca de skincare consolidada e fictícia; claims dão vitória à novata em 44 de 90 comparações em primeira posição, 19 revertem ao inverter a ordem (13/20 GPT, 6/8 Claude, 0/16 Gemini)",
+      "data": "2027-01-01",
+      "post": "2027-01-01-artigo-argumento-de-marketing-pode-fazer-a-ordem-decidir-a-recomendacao-da-ia"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49569",
+      "urls": [
+        "https://arxiv.org/abs/2612.49569"
+      ],
+      "tema": "Artigo: ProxyStaff (Shang/UCSD e Ying/Lygo) aprende escala mínima por função a partir de receita e transações; duas redes de alimentação (13 e 8 lojas, 2026); atende nível dos gerentes com menos horas em 20 de 24 configurações, economia de 26,7%-29,1% com N-HiTS; só backtest",
+      "data": "2027-01-01",
+      "post": "2027-01-01-artigo-escala-de-restaurantes-aprendida-pela-receita-usa-ate-29-menos-horas"
     }
   ]
 }
