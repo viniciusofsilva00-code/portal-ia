@@ -4080,6 +4080,53 @@
       "tema": "Artigo: ProxyStaff (Shang/UCSD e Ying/Lygo) aprende escala mínima por função a partir de receita e transações; duas redes de alimentação (13 e 8 lojas, 2026); atende nível dos gerentes com menos horas em 20 de 24 configurações, economia de 26,7%-29,1% com N-HiTS; só backtest",
       "data": "2027-01-01",
       "post": "2027-01-01-artigo-escala-de-restaurantes-aprendida-pela-receita-usa-ate-29-menos-horas"
+    },
+    {
+      "url": "https://security.plaud.ai/notice",
+      "urls": [
+        "https://security.plaud.ai/notice",
+        "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "https://hacked.com/news/plaud-cloud-recordings-2026-report/"
+      ],
+      "tema": "Plaud confirma acesso indevido à nuvem na AWS (detectado em 15/12, afetados identificados em 31/12): gravações, transcrições e resumos de IA de parte dos clientes; sem número de afetados; 90 dias grátis",
+      "data": "2027-01-02",
+      "post": "2027-01-02-plaud-confirma-acesso-indevido-a-gravacoes-e-transcricoes"
+    },
+    {
+      "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+      "urls": [
+        "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/"
+      ],
+      "tema": "Alerta da OpenAI sobre mensagens no ChatGPT leva Polícia Civil de MT a busca e apreensão em Alta Floresta (31/12); polícia cita Decreto 12.975/2026 sobre repasse de conteúdo por provedores",
+      "data": "2027-01-02",
+      "post": "2027-01-02-alerta-da-openai-leva-policia-de-mt-a-investigar-usuario-do-chatgpt"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49265",
+      "urls": [
+        "https://arxiv.org/abs/2612.49265"
+      ],
+      "tema": "code-vad (HN): detector de voz em 18 KiB de C99 sem rede neural, 857 parâmetros gaussianos + HMM, 801x tempo real; supera Silero v5 em FA@5% no dev, perde em áudio real e babble",
+      "data": "2027-01-02",
+      "post": "2027-01-02-code-vad-detecta-voz-em-18-kib-de-c-sem-rede-neural"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50124",
+      "urls": [
+        "https://arxiv.org/abs/2612.50124"
+      ],
+      "tema": "Artigo: Chen, Shah e Zhang (UC Irvine/Wenzhou-Kean), precificação algorítmica com custo de troca; teste estático esconde sobrepreço; depósitos EUA margem estática 421 bp vs corrigida 70 bp (modelo dinâmico 68); Q-learning cobra 16,7% acima sem custo de troca, 2,7% com s=0,5; agentes de IA que eliminam custo de troca: preço -3,7% em competição, +9,5% com Q-learning",
+      "data": "2027-01-02",
+      "post": "2027-01-02-artigo-algoritmos-de-preco-cobram-mais-quando-aprendem-juntos"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50085",
+      "urls": [
+        "https://arxiv.org/abs/2612.50085"
+      ],
+      "tema": "Artigo: Xu e Kim (LLM4ECommerce/WSDM 2027), kappa combinado e comparação com maioria enganam sobre concordância IA-humano; BillSC vantagem mínima sob hipóteses; busca de produtos (10 mil pares EN/DE) 5 de 14 gaps trocam de sinal",
+      "data": "2027-01-02",
+      "post": "2027-01-02-artigo-concordancia-entre-ia-e-humanos-no-e-commerce-pode-enganar"
     }
   ]
 }
